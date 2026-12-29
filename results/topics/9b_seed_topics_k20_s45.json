@@ -1,0 +1,54 @@
+{
+ "seed": 45,
+ "topics": [
+  {
+   "id": 1,
+   "name": "교통·운송",
+   "description": "도로, 철도, 항공, 해운 등 이동과 물류에 관한 뉴스",
+   "count_in_pool": 101,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "문화·예술",
+   "description": "공연, 전시, 출판, 대중문화 등 문화 활동에 관한 뉴스",
+   "count_in_pool": 167,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "정치·행정",
+   "description": "대통령 권한과 입법부 간 갈등 및 인사 임명 관련 뉴스",
+   "count_in_pool": 389,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "건강·의료",
+   "description": "만성 질환 유병률 증가 등 국민 건강 관련 뉴스",
+   "count_in_pool": 36,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "국제 관계",
+   "description": "미국 패권과 글로벌 지형 변화에 관한 뉴스",
+   "count_in_pool": 169,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "날씨·기상",
+   "description": "일기예보와 기후 변화 등 대기 상태 관련 뉴스",
+   "count_in_pool": 60,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "스포츠·레저",
+   "description": "스포츠 산업 발전과 관련 인재 양성 및 활동에 관한 뉴스",
+   "count_in_pool": 61,
+   "merged_raw_topics": 1
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "seed": 43,
+ "topics": [
+  {
+   "id": 1,
+   "name": "중동 대피",
+   "description": "한국인 4 명이 일본 하네다공항에 도착했습니다.",
+   "count_in_pool": 4,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 2,
+   "name": "겨울 레저 트렌드",
+   "description": "서울광장 스케이트장이 일평균 3 천여 명의 방문객을 유치한다.",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "남산 곤돌라 공사 중단",
+   "description": "법원이 집행정지 재신청을 인용해 공사가 계속 중단됩니다.",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "극한기상",
+   "description": "북극 찬바람으로 서울과 판문점이 영하 20 도까지 떨어졌다.",
+   "count_in_pool": 19,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 5,
+   "name": "그린에너지 협력",
+   "description": "태국과 엘유프로의 대규모 자원생산 계약이 양국 협력을 이끈다.",
+   "count_in_pool": 5,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 6,
+   "name": "칠레 대통령 취임식",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "기어명가 혁신",
+   "description": "62 년 전통 기업이 미래 기술로 새로운 길을 연다.",
+   "count_in_pool": 6,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 8,
+   "name": "전기차 판매량",
+   "description": "유럽 시장에서 휘발유차 판매량을 처음으로 추월했습니다.",
+   "count_in_pool": 4,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 9,
+   "name": "생활 팁",
+   "description": "달걀 보관 시 뾰족한 부분을 아래로 두어야 신선함을 유지합니다.",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 10,
+   "name": "여행 할인",
+   "description": "라쿠텐 트래블이 일본 여행객을 위한 숙소를 최대 50% 할인하는 슈퍼세일을 진행한다.",
+   "count_in_pool": 7,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 11,
+   "name": "범죄 수사",
+   "description": "모텔 살인 사건과 관련 인물들이 재조명된다.",
+   "count_in_pool": 194,
+   "merged_raw_topics": 12
+  },
+  {
+   "id": 12,
+   "name": "동계올림픽 의료 지원",
+   "description": "대찬병원이 밀라노 대회에서 3 회 연속 국제대회 의료 지원을 맡는다.",
+   "count_in_pool": 3,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 13,
+   "name": "주요경제지표",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 20,
+   "merged_raw_topics": 8
+  },
+  {
+   "id": 14,
+   "name": "중동 분쟁",
+   "description": "이스라엘과 레바논 간 군사 충돌이 격화되고 있다.",
+   "count_in_pool": 43,
+   "merged_raw_topics": 9
+  },
+  {
+   "id": 15,
+   "name": "정치 개혁",
+   "description": "여권 통합과 협치를 위한 청와대 개편이 시작된다.",
+   "count_in_pool": 667,
+   "merged_raw_topics": 149
+  },
+  {
+   "id": 16,
+   "name": "쓰레기 봉투 품귀 현상",
+   "description": "사재기 탓에 재고 부족이 아니라고 경기도가 밝힙니다.",
+   "count_in_pool": 3,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "AI 기술 제공",
+   "description": "프렌들리AI 가 K-EXAONE 을 28 일까지 무료로 제공합니다.",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 18,
+   "name": "군사 전략",
+   "description": "러시아가 동해 상공에서 핵무기 탑재 폭격기를 11 시간 비행하며 실전 능력을 과시했다.",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "노동 시간 개혁",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "화재 안전",
+   "description": "서울 종로 귀금속 상가에서 발생한 화재로 인명 피해는 없었습니다.",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  }
+ ]
+}

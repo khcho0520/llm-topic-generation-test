@@ -1,0 +1,47 @@
+{
+ "seed": 43,
+ "topics": [
+  {
+   "id": 1,
+   "name": "기술·과학",
+   "description": "인공지능과 하드웨어를 활용한 에너지 효율 혁신에 관한 뉴스",
+   "count_in_pool": 46,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "가상자산",
+   "description": "암호화폐 거래 및 시장 변동성에 관한 뉴스",
+   "count_in_pool": 60,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "교통·운송",
+   "description": "도로, 철도, 항공, 해운 등 이동과 물류에 관한 뉴스",
+   "count_in_pool": 82,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "문화·예술",
+   "description": "공연, 전시, 출판, 대중문화 등 문화 활동에 관한 뉴스",
+   "count_in_pool": 133,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "날씨",
+   "description": "기온과 강수 등 일상생활에 영향을 미치는 기상 현상에 관한 뉴스",
+   "count_in_pool": 84,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "정치·선거",
+   "description": "정당 내 후보 경선 및 당선 과정에 관한 뉴스",
+   "count_in_pool": 583,
+   "merged_raw_topics": 1
+  }
+ ]
+}

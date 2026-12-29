@@ -1,0 +1,145 @@
+{
+ "seed": 46,
+ "topics": [
+  {
+   "id": 1,
+   "name": "멸종위기 두루미 관찰",
+   "description": "전봇대 철거 후 겨울철 두루미가 돌아온 자연 보호 소식",
+   "count_in_pool": 3,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 2,
+   "name": "정치 내홍",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 246,
+   "merged_raw_topics": 8
+  },
+  {
+   "id": 3,
+   "name": "학교 폭력 피해 사망 사건",
+   "description": "가해학생 징역형 선고로 교육 현장 안전 문제 대두",
+   "count_in_pool": 13,
+   "merged_raw_topics": 7
+  },
+  {
+   "id": 4,
+   "name": "눈폭탄과 노숙자 문제",
+   "description": "삿포로에 쌓인 눈으로 공항에서 7000 명이 노숙하는 상황 발생",
+   "count_in_pool": 12,
+   "merged_raw_topics": 10
+  },
+  {
+   "id": 5,
+   "name": "카드 배송기사 금 요구 사건",
+   "description": "잠복 경찰에 덜미를 잡힌 황당한 사기 수법",
+   "count_in_pool": 40,
+   "merged_raw_topics": 33
+  },
+  {
+   "id": 6,
+   "name": "중동 분쟁 심화",
+   "description": "미 국무부 출국 경고와 하늘 통제 등 긴박한 지역 상황",
+   "count_in_pool": 183,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 7,
+   "name": "법원행정처장 위헌 주장",
+   "description": "사법부 독립성 훼손 우려와 법 왜곡죄 악용 위험 제기",
+   "count_in_pool": 51,
+   "merged_raw_topics": 22
+  },
+  {
+   "id": 8,
+   "name": "돌봄 경력 인정",
+   "description": "육아와 가사 노동도 전문성 있는 일로 인정받아야 함",
+   "count_in_pool": 6,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 9,
+   "name": "날씨",
+   "description": "오늘 날짜와 지역별 기온, 강수 확률 등 날씨 정보 제공",
+   "count_in_pool": 24,
+   "merged_raw_topics": 9
+  },
+  {
+   "id": 10,
+   "name": "건강 정보",
+   "description": "종합비타민 섭취가 노화를 늦추는 효과와 더 중요한 건강 팁 소개",
+   "count_in_pool": 28,
+   "merged_raw_topics": 14
+  },
+  {
+   "id": 11,
+   "name": "정치인 별세",
+   "description": "이해찬 전 총리 베트남 심근경색 이송 후 사망 소식",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "ESS 배터리 생산 확대",
+   "description": "LG엔솔과 GM 합작으로 미국 생산라인 전환 및 능력 증대",
+   "count_in_pool": 58,
+   "merged_raw_topics": 9
+  },
+  {
+   "id": 13,
+   "name": "관세 정책",
+   "description": "미국이 한국과 무역 협상을 통해 관세 문제를 해결할 계획입니다.",
+   "count_in_pool": 37,
+   "merged_raw_topics": 18
+  },
+  {
+   "id": 14,
+   "name": "[withheld: overlaps a headline]",
+   "description": "디지털 플랫폼을 활용한 새로운 직종 등장 및 일자리 창출 소식",
+   "count_in_pool": 2,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "청년 고용 위기",
+   "description": "제조업 취업자 비율 하락으로 작년 6 만여명 감소",
+   "count_in_pool": 15,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 16,
+   "name": "주식 시장 상승",
+   "description": "코스피와 코스닥이 연이어 주요 지수 기록을 경신했습니다.",
+   "count_in_pool": 33,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 17,
+   "name": "환율 변동 대응",
+   "description": "달러 환전과 예금 급증으로 인한 금융 시장 관심 증가",
+   "count_in_pool": 215,
+   "merged_raw_topics": 42
+  },
+  {
+   "id": 18,
+   "name": "인사",
+   "description": "1 월 26 일 주요 기관과 기업의 임원 및 직원 인사 변동 소식입니다.",
+   "count_in_pool": 20,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 19,
+   "name": "장애인 뉴스포츠 교실 운영",
+   "description": "중구가 올해도 장애인들을 위한 스포츠 교육 프로그램을 연다.",
+   "count_in_pool": 6,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 20,
+   "name": "합격자 현수막 내리기 금지",
+   "description": "시험 기간에 성실한 학습 분위기 조성 필요",
+   "count_in_pool": 2,
+   "merged_raw_topics": 1
+  }
+ ]
+}

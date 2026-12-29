@@ -1,0 +1,61 @@
+{
+ "seed": 46,
+ "topics": [
+  {
+   "id": 1,
+   "name": "교통·운송",
+   "description": "도로, 철도, 항공, 해운 등 이동과 물류에 관한 뉴스",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "문화·예술",
+   "description": "공연, 전시, 출판, 대중문화 등 문화 활동에 관한 뉴스",
+   "count_in_pool": 166,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "건강",
+   "description": "의학적 연구와 생활 습관이 신체 건강에 미치는 영향에 관한 뉴스",
+   "count_in_pool": 83,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "스포츠",
+   "description": "스포츠 산업과 마케팅 등 관련 활동에 관한 뉴스",
+   "count_in_pool": 56,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "경제",
+   "description": "국가 전체의 생산량 변화와 산업별 성장률 관련 뉴스",
+   "count_in_pool": 144,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "날씨",
+   "description": "기온 변화와 일교차에 대한 주의보 관련 뉴스",
+   "count_in_pool": 30,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "가상자산",
+   "description": "암호화폐 거래와 시장 변동성에 관한 뉴스",
+   "count_in_pool": 116,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "국제정치",
+   "description": "국가 간 외교 관계와 영토 분쟁 관련 뉴스",
+   "count_in_pool": 388,
+   "merged_raw_topics": 1
+  }
+ ]
+}

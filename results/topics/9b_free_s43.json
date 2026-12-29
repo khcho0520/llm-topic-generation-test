@@ -1,0 +1,334 @@
+{
+ "seed": 43,
+ "topics": [
+  {
+   "id": 1,
+   "name": "반도체 기술 발전",
+   "description": "SK하이닉스가 HBM4 개발을 성공적으로 완료했습니다.",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "[withheld: overlaps a headline]",
+   "description": "벤츠 전기차 핵심 부품 공급 시작",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "극한 추위와 눈폭탄으로 공항 노숙자가 급증하는 기상 재",
+   "description": "삿포로에서 7000 명이 공항에 머물러 있습니다.",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "[withheld: overlaps a headline]",
+   "description": "가해자가 징역형을 선고받았습니다.",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "윤석열 체포 방해 사건",
+   "description": "특검 구형 징역 10 년 선고가 TV 생중계됩니다.",
+   "count_in_pool": 90,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "정치권 인사 선출",
+   "description": "친청과 친명 진영별 최고위원이 각각 당선되었습니다.",
+   "count_in_pool": 67,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "[withheld: overlaps a headline]",
+   "description": "정부와 지자체 주요 인사들의 임명 및 이직 소식입니다.",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "서울시장 후보 경선",
+   "description": "오세훈 등 3인 출마와 이상규 컷오프 소식입니다.",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "금융 인사이동",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "홈플러스 사태 김병주 회장 구속영장 기각",
+   "description": "MBK 회장 구속 영장이 기각된 사건입니다.",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "미국 하원 쿠팡 대표 조사",
+   "description": "한국 상황 유감 표명 등",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "미·이란 전쟁 위기",
+   "description": "이번 주말 공습 가능성으로 긴장 고조됩니다.",
+   "count_in_pool": 64,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "트럼프 그린란드 파병 위협",
+   "description": "유럽국에 무력 사용 경고와 노코멘트 입장 발표",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "대만 분쟁 대비 강화",
+   "description": "중국과 미국이 무력 압박 자제 촉구에 훈련을 강화할 것",
+   "count_in_pool": 33,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "트럼프 한국산 차 관세 인상",
+   "description": "한미 무역합의 전향으로 되돌릴지 주목됩니다.",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "대법관 증원 및 법왜곡죄 관련 필리버스터",
+   "description": "미국 상원에서 법안 처리를 막기 위한 장시간 토론이 예상됩니다.",
+   "count_in_pool": 30,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "호르무즈 봉쇄",
+   "description": "하루 80 척에서 2 척으로 줄어든 선박 통행이 세계 경제를 위협합니다.",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "물가 상승",
+   "description": "세븐일레븐부터 명품까지 새해 벽두에 상품 가격이 줄어든다.",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "국민연금 인상",
+   "description": "올해부터 연금 수령액이 최대 325 만원까지 늘어납니다.",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "무상교육·보육 확대",
+   "description": "올해부터 4 세 아동도 교육과 보육 혜택을 받습니다.",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "청년 실업률 증가",
+   "description": "20 대 일자리가 12 분기 연속 감소하는 추세입니다.",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "소득 격차 및 일자리 부족",
+   "description": "세종시민 소득 불평등 심화와 일자리 부재 원인으로 58.8%가 지적합니다.",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "환율 방어",
+   "description": "달러예금 감소와 원화 환전 증가로 은행들이 대응합니다.",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "가계부 마이너스 및 이자 비용 증가",
+   "description": "월 이자 부담이 크게 늘어나는 가계 경제 위기입니다.",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "AI 경제 영향",
+   "description": "인공지능이 주식 시장 상승과 위험 요인으로 작용합니다.",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "증권사 순익 사상 최대",
+   "description": "작년 실적 10 조 육박하며 전년 대비 39% 급증했습니다.",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "셀트리온 역대 최대 영업이익",
+   "description": "바이오 기업 실적 호조와 주가 상승 소식입니다.",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "[withheld: overlaps a headline]",
+   "description": "반도체 및 스마트폰 매출 호조로 역사적 기록을 세웠습니다.",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "주식 시장 기록",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "한·중 정상회담",
+   "description": "양국 지도자가 주요 현안과 협력 방안을 논의합니다.",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "부동산 정책",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 38,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "임금 인상 협상",
+   "description": "사측이 제시한 개편안에 노조가 인상률 합의를 요구합니다.",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "취업 지원",
+   "description": "두드리는 자에게 취업 기회를 주는 프로그램 소식입니다.",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "하청노동자 직접고용 불공정 논란",
+   "description": "간접고용 구조가 근로자 권리를 침해하는 문제입니다.",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 35,
+   "name": "오늘의 날씨",
+   "description": "1 월 12 일 기상 정보와 생활 수칙 안내입니다.",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 36,
+   "name": "고지혈증 검사 후 첫 진료비 면제 및 당뇨검사 지원",
+   "description": "건강검진 항목 확대와 의료비 부담 경감 소식입니다.",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 37,
+   "name": "외식 스타트업 인증",
+   "description": "맸집이 벤처기업과 중기부 프로그램에 선정되었습니다.",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 38,
+   "name": "정치인 공천헌금 의혹",
+   "description": "배우자 피의자 출석으로 관여 혐의가 드러났습니다.",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 39,
+   "name": "폭설 피해 사망 사고",
+   "description": "극한 날씨에서 휴대폰 충전 중 대학생이 숨진 사건입니다.",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 40,
+   "name": "에너지 가격 상승",
+   "description": "LNG 가격 급등으로 산업용 전기료 부담이 커졌습니다.",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 41,
+   "name": "유가 폭등으로 항공권 가격 급상승 및 운항 중단 우려",
+   "description": "석유 가격 상승이 항공 산업에 미치는 영향입니다.",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 42,
+   "name": "요소수 가격 폭등",
+   "description": "중동 공급망 쇼크와 에틸렌 고갈이 원인으로 작용합니다.",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 43,
+   "name": "퇴직금 탈세 신고 협박 사건",
+   "description": "회사 대표가 직원에게 추가 퇴직금을 주지 않으면 탈세 신고를 하겠다고 협박한 사건입니다.",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 44,
+   "name": "성범죄 및 협박 사건",
+   "description": "전자발찌를 이용해 살인 전과자를 협박하며 성추행한 사건입니다.",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 45,
+   "name": "불법 대출 및 추심 사건",
+   "description": "연 이자 6800% 등 고금리 대출 뒤 불법 추심 주의보입니다.",
+   "count_in_pool": 23,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 46,
+   "name": "정치인 반미 행보",
+   "description": "베네수엘라 대통령이 나이키를 입고 뉴욕에서 미국을 비판했습니다.",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 47,
+   "name": "수레바퀴 아래서",
+   "description": "직설적인 제목을 가진 특정 사건이나 주제를 분류할 수 없습니다.",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  }
+ ]
+}

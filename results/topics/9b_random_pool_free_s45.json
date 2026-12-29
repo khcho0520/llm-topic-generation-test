@@ -1,0 +1,264 @@
+{
+ "seed": 45,
+ "topics": [
+  {
+   "id": 1,
+   "name": "유명인 소비 문화",
+   "description": "강선우가 김경에게 쇼핑백을 직접 돌려준 에피소드",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "경제 투자 유치",
+   "description": "이 대통령이 한국 시장을 저평가된 세계 최고 투자처로 만들겠다고 약속함",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "에너지 정책",
+   "description": "김용범이 이번 주 내로 석유 최고가격제를 시행하겠다고 발표함",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "감사위원 임명",
+   "description": "전 민주당 최고위원이 새 감사위원으로 제청됨",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "금융 인사",
+   "description": "한국은행 총재 후보에 BIS 국장을 지명한 것으로 알려짐",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "미국 금리 정책",
+   "description": "연준 내부 의견 차이로 금리 인하 기대감이 약화됨",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "유럽 파병 거부로 트럼프가 분노한 국제 관계 갈등",
+   "description": "유럽 파병 거부로 트럼프가 분노한 국제 관계 갈등",
+   "count_in_pool": 54,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "이란 군사 정변",
+   "description": "총사령관 포함 군 최고위급 40명 사망으로 임시 지도부 구성됨",
+   "count_in_pool": 41,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "북한 정권 교묘한 이미지 관리",
+   "description": "김정은 우상화 강화와 경축 행사 표현 변경",
+   "count_in_pool": 31,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "부동산 정책",
+   "description": "다주택자에 대한 대통령의 강력한 압박과 규제 강화 발표함",
+   "count_in_pool": 32,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "정치 논쟁",
+   "description": "김어준과 김민석이 방미 주장에 대해 격렬하게 반박함",
+   "count_in_pool": 50,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "가상자산 규제",
+   "description": "빗썸 오지급 사태로 유령 비트코인 등 구조적 허점 비판",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "주민 대표 방치",
+   "description": "약속 불이행으로 151 명이 사망하는 사건 발생함",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "산업 안전 사고",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "종교 범죄",
+   "description": "교회 합창단장이 여고생을 학대해 살해한 혐의로 징역 25 년 확정됨",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "범죄 피해",
+   "description": "흉기 피습으로 치료 하루 만에 숨진 20 대 여성 발생함",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "정치 재판",
+   "description": "법원이 윤석열 전 대통령의 내란 혐의 1심 선고 생중계 진행함",
+   "count_in_pool": 34,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "정치 수사",
+   "description": "종합특검이 윤한홍 의원의 관저 이전 의혹으로 압수수색을 진행함",
+   "count_in_pool": 60,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "금융 범죄",
+   "description": "ATM 과다 인출로 업무방해 및 사기죄 처벌 수위 논의됨",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "중동 평화",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "미국 정치",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "관세 정책",
+   "description": "미국이 과잉 생산 우려를 이유로 아시아 국가에 대한 조사를 예고함",
+   "count_in_pool": 47,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "중국 정치 권력 구조 변화",
+   "description": "장유샤 몰락으로 시진핑 체제가 강화되는 양상 분석됨",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "노동자-대통령 소통",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 20,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "병무청 관련 소식",
+   "description": "병무청 등 정부 기관의 업무나 정책과 관련된 새로운 주제입니다.",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "남북 관계",
+   "description": "한한령과 서해 구조물 등 현안 해결을 위한 공감대 형성",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "전력 요금 정책",
+   "description": "한전 부채와 흑자 사이 산업용 요금 인상 딜레마",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "날씨 변화",
+   "description": "봄비 이후 꽃샘추위로 기온이 급격히 떨어짐",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "식품 가격 정책",
+   "description": "파리바게뜨가 물가 안정에 동참하며 빵 가격을 인하함",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "온라인 유통 경쟁",
+   "description": "쿠팡 이탈 고객들이 주요 경쟁사 이용 급증함",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "기업 실적",
+   "description": "한국콜마가 역대 최대 영업이익을 기록함",
+   "count_in_pool": 22,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "AI 기술 도입",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "반도체 교육",
+   "description": "광운대와 베트남 대학이 공동으로 반도체 설계 강의를 진행함",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "한국 화학공업 부활",
+   "description": "쇠락한 산업을 되살리려는 20 대 창업가의 혁신적 아이디어",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 35,
+   "name": "자동차 공유 사업",
+   "description": "현대차가 신차와 중고차를 연계한 직접 대여 서비스를 강화함",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 36,
+   "name": "서울 혁신 선대위",
+   "description": "오세훈이 선거 전 혁신을 최우선으로 강조함",
+   "count_in_pool": 23,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 37,
+   "name": "의료 혁신",
+   "description": "인하대 원장이 개원 30주년 기념으로 미래인 프로젝트를 통해 의료 혁신을 가속화함",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  }
+ ]
+}

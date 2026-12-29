@@ -1,0 +1,47 @@
+{
+ "seed": 42,
+ "topics": [
+  {
+   "id": 1,
+   "name": "교통·운송",
+   "description": "도로, 철도, 항공, 해운 등 이동과 물류에 관한 뉴스",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "문화·예술",
+   "description": "공연, 전시, 출판, 대중문화 등 문화 활동에 관한 뉴스",
+   "count_in_pool": 133,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "건강·의료",
+   "description": "고지혈증 및 당뇨 검사 비용 지원 정책 관련 뉴스",
+   "count_in_pool": 51,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "날씨",
+   "description": "기온과 강수 등 일상생활에 영향을 미치는 기상 현상에 관한 뉴스",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "경제·금융",
+   "description": "원유 가격 상승과 연준 정책에 따른 환율 및 주식 시장 변동성 뉴스",
+   "count_in_pool": 188,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "정치·사회",
+   "description": "정국과 관련된 주요 이슈 및 사회적 갈등에 관한 뉴스",
+   "count_in_pool": 597,
+   "merged_raw_topics": 1
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "seed": 46,
+ "topics": [
+  {
+   "id": 1,
+   "name": "정치 내홍",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 223,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "미국 쿠팡 투자사 한국 정부 차별적 대우 조사 요청",
+   "description": "해외 기업과 정부의 무역 갈등 및 투자 환경 논란 심화",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "중동 분쟁 심화",
+   "description": "미 국무부 출국 경고와 하늘 통제 등 긴박한 지역 상황",
+   "count_in_pool": 150,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "미국 대선 조작 의혹",
+   "description": "영상 증거와 진술 신뢰도 논란이 커지며 정치적 혼란 심화",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "일본 총선 압승과 헌법 개정",
+   "description": "전쟁 가능 국가 지정 논란이 커지며 지역 정세 불안 심화",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "미 베네수엘라 공습 성공 및 마두로 체포",
+   "description": "트럼프 행정부의 군사 개입과 지역 정세 변화",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "법원행정처장 위헌 주장",
+   "description": "사법부 독립성 훼손 우려와 법 왜곡죄 악용 위험 제기",
+   "count_in_pool": 29,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "날씨",
+   "description": "오늘 날짜와 지역별 기온, 강수 확률 등 날씨 정보 제공",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "대학생 게임 중 뇌동맥 파열로 숨진 사건",
+   "description": "밤샘 게임으로 인한 건강 위험과 사고 예방 필요성 제기",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "치매 예방법",
+   "description": "독서와 글쓰기 등 인지 활동이 위험을 낮추는 방법 소개",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "건강 정보",
+   "description": "종합비타민 섭취가 노화를 늦추는 효과와 더 중요한 건강 팁 소개",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "AI 혁신 필요성",
+   "description": "가계 대출 한계를 넘어 절박한 기술 혁신이 요구됨",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "반도체 산업 동향",
+   "description": "중국 파운드리 생산 능력 대폭 확대 및 기술 지원 강화 소식",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "ESS 배터리 생산 확대",
+   "description": "LG엔솔과 GM 합작으로 미국 생산라인 전환 및 능력 증대",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "현대차 자율주행 로봇 양산 시작",
+   "description": "CES 2026 로보틱스 최고혁신상 수상 및 1분기 생산 개시",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "중장년 전문성 활용 일자리 사업",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "관세 정책",
+   "description": "미국이 한국과 무역 협상을 통해 관세 문제를 해결할 계획입니다.",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "청년 고용 위기",
+   "description": "제조업 취업자 비율 하락으로 작년 6 만여명 감소",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "반도체 기업 실적 호조",
+   "description": "삼성전자가 영업익을 크게 늘리며 시장 활기를 보여줍니다.",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "주식 시장 상승",
+   "description": "코스피와 코스닥이 연이어 주요 지수 기록을 경신했습니다.",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "경상수지 사상 최대 흑자",
+   "description": "해외 투자 수익으로 연 300 억 달러 이상 달성",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "부동산 시장 동향",
+   "description": "전세와 매매가 상승률 차이로 인한 갱신 계약 증가 현상",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "고유가 대응",
+   "description": "취약계층 지원과 시한부 훈풍 등 에너지 가격 상승 영향 분석",
+   "count_in_pool": 26,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "소득 불평등 체감도 악화",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "유통가 외국인 쇼핑 박람회",
+   "description": "해외 구매 수요 증가로 인한 글로벌 유통 시장 활기",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "[withheld: overlaps a headline]",
+   "description": "학업 기회 확대를 위한 편입 수요 급증 현상",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "환율 변동 대응",
+   "description": "달러 환전과 예금 급증으로 인한 금융 시장 관심 증가",
+   "count_in_pool": 41,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "전기차 구매 지원",
+   "description": "내연차 교체 시 추가 보조금 지급 정책 추진",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "역세권 주택 인센티브",
+   "description": "용적률 확대와 장기전세 공급을 위한 파격적 정책 추진",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "기초연금 정책",
+   "description": "부부 감액 축소와 저소득층 우선 증액을 시사합니다.",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "채무면책 대상 확대",
+   "description": "채무원금 상한액이 5 천만 원으로 높아져 빚 갚기 부담 경감",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "교육 준비 전략",
+   "description": "기출문제 풀이로 시험 대비 효율을 높이는 방법 소개",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "노조 교섭 창구 분리",
+   "description": "정부와 기업이 다수 노조를 만나도록 교섭 구조를 변경합니다.",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "퇴직연금 의무화",
+   "description": "회사 외부 기금 운용으로 연금 제도가 강화됩니다.",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 35,
+   "name": "인사",
+   "description": "1 월 26 일 주요 기관과 기업의 임원 및 직원 인사 변동 소식입니다.",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 36,
+   "name": "금융 인사",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  }
+ ]
+}

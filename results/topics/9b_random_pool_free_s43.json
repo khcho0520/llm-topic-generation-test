@@ -1,0 +1,229 @@
+{
+ "seed": 43,
+ "topics": [
+  {
+   "id": 1,
+   "name": "극한기상",
+   "description": "북극 찬바람으로 서울과 판문점이 영하 20 도까지 떨어졌다.",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "법의학자 사망",
+   "description": "유명 법의학자의 죽음과 그 의미를 다룬다.",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "범죄 수사",
+   "description": "모텔 살인 사건과 관련 인물들이 재조명된다.",
+   "count_in_pool": 85,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "항공 안전 사고",
+   "description": "콜롬비아에서 정치인 탑승객 15 명이 사망하는 추락 사고가 발생했다.",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "이란 내정",
+   "description": "유혈 진압에 대한 대통령의 사과와 내부 결속을 다룬다.",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "전 대통령 내란 혐의",
+   "description": "윤석열 전 대통령의 내란우두머리 혐의로 무기징역이 선고됩니다.",
+   "count_in_pool": 50,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "정치인 비리 수사",
+   "description": "김경 시인이 공천헌금 문제를 인정하고 귀국합니다.",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "오늘의 날씨",
+   "description": "2 월 24 일날씨 예보와 기온 변화에 대한 정보를 제공합니다.",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "주요경제지표",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "중동 분쟁",
+   "description": "이스라엘과 레바논 간 군사 충돌이 격화되고 있다.",
+   "count_in_pool": 26,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "NGO 활동",
+   "description": "생명의 마지막 보루를 지키는 현장 지원과 구호 활동을 다룬다.",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "경제 정책",
+   "description": "당정 협의를 통해 총수요 진작과 퇴직연금 개선을 추진한다.",
+   "count_in_pool": 51,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "정치 개혁",
+   "description": "여권 통합과 협치를 위한 청와대 개편이 시작된다.",
+   "count_in_pool": 123,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "북·러 협력 강화",
+   "description": "김정은 위원장이 새로운 투쟁 전략과 사업총화보고를 발표합니다.",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "반도체 산업",
+   "description": "SK 하이닉스가 해외 증시 복귀와 금의환향 전략을 추진한다.",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "에너지 절감",
+   "description": "삼성그룹 전 사업장에서 고강도 절약 모드를 운영한다.",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "반도체 산업",
+   "description": "메모리 기술 혁신과 AI 수요 변화가 시장 전망을 바꾼다.",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "금융 시장 전망",
+   "description": "거래소 이사장이 코스피 상승 여력과 중복상장 근절 의지를 밝힌다.",
+   "count_in_pool": 20,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "역사 왜곡 논란",
+   "description": "소녀상 훼손을 극우단체가 사자명예훼손으로 고소합니다.",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "북·미 관계",
+   "description": "그린란드 영유권 분쟁으로 캐나다와 트럼프가 외교적 고심에 빠졌다.",
+   "count_in_pool": 94,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "국제 정세",
+   "description": "베네수엘라 지도자가 미국 법정에선 무죄를 주장하며 외교적 긴장을 고조시킨다.",
+   "count_in_pool": 26,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "재테크 논란",
+   "description": "트럼프 부자의 플랫폼과 드론 투자 방식이 화제가 된다.",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "지방선거 후보 등록",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "복지 정책",
+   "description": "복지부 조사보고서 직접 요청 부재에 대응 의지 논란이 일고 있다.",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "사회적 고립",
+   "description": "비만과 자살 등 40 대 남성의 삶의 질이 악화되고 있다.",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "교육 정책",
+   "description": "교총이 악성 민원에 대응하며 학교와 교사 보호를 강조합니다.",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "수도권 주택 가격 폭등",
+   "description": "서울 평당 3 억 원 등 과도한 집값 상승을 시정해야 한다.",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "인권 정책",
+   "description": "촉법소년 연령 하향에 대한 인권위의 반대 입장을 다룬다.",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "금리 정책",
+   "description": "파월 연준 의장이 중동 인플레 우려로 금리 인하 시점을 늦추는 입장을 밝혔다.",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "독 - 중 관계 개선",
+   "description": "메르츠 총재와 시진핑 주석의 정상회담이 양국 협력 신호를 보낸다.",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "군사 전략",
+   "description": "손자병법과 트럼프의 체포 작전 관련 분석을 다룬다.",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "군사 전략",
+   "description": "러시아가 동해 상공에서 핵무기 탑재 폭격기를 11 시간 비행하며 실전 능력을 과시했다.",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  }
+ ]
+}

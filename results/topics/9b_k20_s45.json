@@ -1,0 +1,145 @@
+{
+ "seed": 45,
+ "topics": [
+  {
+   "id": 1,
+   "name": "수레바퀴 아래서",
+   "description": "직설적인 제목을 가진 특정 사건이나 주제를 분류할 수 없음",
+   "count_in_pool": 6,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 2,
+   "name": "동물 학대 논란",
+   "description": "중국 놀이기구에 진짜 말을 사용한다는 충격적 보도가 나왔다",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 3,
+   "name": "보복 대행 범죄",
+   "description": "가상화폐 대가로 타인 가해 행위를 감수한 20 대가 구속됨",
+   "count_in_pool": 18,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "손상화폐 이환",
+   "description": "장판과 습기로 훼손된 화폐가 이르면 지구 한 바퀴를 돈다",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "중국 경제 성장률 발표와 인구 감소 현상 분석",
+   "description": "중국 경제 성장률 발표와 인구 감소 현상 분석",
+   "count_in_pool": 24,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 6,
+   "name": "날씨 정보",
+   "description": "1 월 20 일의 기온과 강수 확률 등 오늘의 날씨 전망을 알려줌",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "국제 안보",
+   "description": "이스라엘과 이란 간 군사 충돌로 미군 공습 의혹이 제기됨",
+   "count_in_pool": 93,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 8,
+   "name": "성폭력 및 상해 사건",
+   "description": "연인 간 오피스텔 내 폭행과 체포 소식 보도",
+   "count_in_pool": 89,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 9,
+   "name": "산업 안전",
+   "description": "조선업 산재 사망자가 역대 최고치를 경신할 것으로 전망됨",
+   "count_in_pool": 10,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 10,
+   "name": "정치 스캔들",
+   "description": "김병기 의원 공천 헌금 의혹 소환 조사 보도",
+   "count_in_pool": 213,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 11,
+   "name": "국제 안보",
+   "description": "트럼프가 베네수엘라 공습 성공과 마두로 체포를 발표함",
+   "count_in_pool": 127,
+   "merged_raw_topics": 8
+  },
+  {
+   "id": 12,
+   "name": "법안 통과",
+   "description": "사법 3법 등 쟁점법안이 오늘 본회의에서 강행될 예정임",
+   "count_in_pool": 31,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 13,
+   "name": "AI 산업 전망",
+   "description": "일반 기업까지 AI 수요 폭발로 성장 동력이 될 것임",
+   "count_in_pool": 16,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 14,
+   "name": "일본 개헌",
+   "description": "다카이치 내각이 전쟁 가능국으로의 개헌을 가속화할 것임",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "경제 지표",
+   "description": "해외 투자와 경상수지 흑자가 사상 최대치를 기록함",
+   "count_in_pool": 28,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 16,
+   "name": "정치 소통 방식",
+   "description": "비언어적 의사소통인 필담이 정치적 대화에 효과적임",
+   "count_in_pool": 19,
+   "merged_raw_topics": 8
+  },
+  {
+   "id": 17,
+   "name": "주거 문제",
+   "description": "서울 전월세 상승과 주택 공급 속도전 필요성 제기",
+   "count_in_pool": 196,
+   "merged_raw_topics": 40
+  },
+  {
+   "id": 18,
+   "name": "브랜드 대상 공모",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 19,
+   "name": "금융 복지",
+   "description": "저신용자도 내달부터 후불 교통카드 발급이 가능해짐",
+   "count_in_pool": 22,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 20,
+   "name": "기업 전략",
+   "description": "현대차그룹이 로봇과 소프트웨어 등 신성장 동력 확보에 나섰다",
+   "count_in_pool": 65,
+   "merged_raw_topics": 8
+  }
+ ]
+}

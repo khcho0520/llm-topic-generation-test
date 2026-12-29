@@ -1,0 +1,215 @@
+{
+ "seed": 46,
+ "topics": [
+  {
+   "id": 1,
+   "name": "교육 프로그램",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "북한 정세",
+   "description": "김정은 딸 주애가 금수산궁전에 참배하며 권력 계승 신호 보냄",
+   "count_in_pool": 23,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "구리 가격 급등",
+   "description": "AI 수요 증가로 공급 부족이 초래한 사상 첫 고가 기록",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "현대차 새만금 투자",
+   "description": "로봇·AI·수소 거점 구축으로 일자리 7 만명 창출 필요성",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "부동산 시장",
+   "description": "집값 상승과 보유세 부담으로 서울 아파트 매도량이 역대 최고치를 기록함",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "전두환 회고록 진실 규명",
+   "description": "광주 시민사회가 9 년 만에 정의 실현을 환영하는 상황",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "편의점 경영권 분쟁",
+   "description": "세븐일레븐 대표 교체와 SPC 섹터 내정 소식",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "출산 저해 요인",
+   "description": "높은 결혼 의향에도 경제적 부담으로 출산을 망설이는 청년층",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "건강보험공단 정규직 채용",
+   "description": "상담 노동자 경력 숨김 문제와 제도 개선 필요성",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "임종기 대화 부재",
+   "description": "요양시설 가족 대부분 동의하나 실제 대화는 4명 중 1명뿐",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "국방 정책",
+   "description": "군함 파견 결정에 여야가 신중한 입장을 보이고 있습니다",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "중동 난민",
+   "description": "레바논 내 어린이 대량 유랑과 드론 위협 상황",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "오늘의 날씨",
+   "description": "2 월 24 일 기상 정보와 생활 안전 주의사항 안내 필요성",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "장애인 이동권",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 76,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "헌재 사건 처리 지연",
+   "description": "법원이 연구반을 발족하며 후속 절차가 진행됨",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "미국 반도체 관세",
+   "description": "미국의 반중 제재 강화와 대응 필요성",
+   "count_in_pool": 28,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "미국 카리브해 제재 유조선 나포",
+   "description": "베네수엘라 관련 해상 제재 위반 사례와 국제 대응 필요성",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "[withheld: overlaps a headline]",
+   "description": "유조선 기막힌 탈출과 해상 안보 대응 필요성",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "중동 정세",
+   "description": "이란 지도부 사망 소식으로 지역 불안과 국제적 대응 필요성",
+   "count_in_pool": 73,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "정치권력 갈등",
+   "description": "공천 장사 근절과 정당 개혁을 위한 강선우·김경 영장 사건 대응 필요성",
+   "count_in_pool": 26,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "[withheld: overlaps a headline]",
+   "description": "오빠 김진우 검찰 송치로 정치권 파문 심화 필요성",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "정치권력 갈등",
+   "description": "전한길 대표가 장동혁 의원의 입장에 대해 즉각적인 답변을 요구하는 상황",
+   "count_in_pool": 87,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "엔비디아 주가 급등과 한국 대표 보상",
+   "description": "반도체 기업 실적 호조와 개인 보상 논란",
+   "count_in_pool": 28,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "사법 시스템 개혁",
+   "description": "도피한 사기범을 '부활'시켜 단죄하는 검찰의 새로운 수사 기법 필요성",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "설전 고기 가격 급등",
+   "description": "대형마트 정부 지원 할인으로 소비자 부담 완화 필요성",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "바이오 기업 해외 진출",
+   "description": "삼성바이오로직스 컨퍼런스 참가로 글로벌 시장 영향력 확대 필요성",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "국가발전전략",
+   "description": "인구위기 대응과 탄소중립 등 중장기 발전 계획 착수 필요성",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "수출 구조 변화",
+   "description": "대형 기업 비중 확대에 따른 산업 경쟁력 재편 필요성",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "환율과 금리 정책",
+   "description": "외환 변동성 대응을 위한 경제 체질 강화 필요성",
+   "count_in_pool": 81,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "산업재해와 임금체불",
+   "description": "대통령에게 드리는 글로 노동권 보호 필요성 강조",
+   "count_in_pool": 23,
+   "merged_raw_topics": 1
+  }
+ ]
+}

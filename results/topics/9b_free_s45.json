@@ -1,0 +1,320 @@
+{
+ "seed": 45,
+ "topics": [
+  {
+   "id": 1,
+   "name": "보복 대행 범죄",
+   "description": "가상화폐 대가로 타인 가해 행위를 감수한 20 대가 구속됨",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "국제 협력",
+   "description": "독일과 중국이 공정 협력과 소통 강화에 합의함",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "중국 경제 성장률 발표와 인구 감소 현상 분석",
+   "description": "중국 경제 성장률 발표와 인구 감소 현상 분석",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "날씨 정보",
+   "description": "1 월 20 일의 기온과 강수 확률 등 오늘의 날씨 전망을 알려줌",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "국제 안보",
+   "description": "미중 대만 포위 훈련으로 군사 긴장이 고조되며 대화 필요성 제기",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "국제 안보",
+   "description": "그린란드 영유권 분쟁으로 북대서양 지역 군사 긴장이 고조됨",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "국제 안보",
+   "description": "이스라엘과 이란 간 군사 충돌로 미군 공습 의혹이 제기됨",
+   "count_in_pool": 38,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "국제 안보",
+   "description": "호르무즈 해협 봉쇄로 세계 에너지 공급망이 위협받음",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "에너지 위기 대응",
+   "description": "고유가 장기화 가능성에 따른 국가적 위기 관리 필요성 제기",
+   "count_in_pool": 25,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "안전 사고",
+   "description": "대낮 하늘에서 불덩어리가 떨어지는 이상 현상과 구조 요청 보도",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "안전 사고",
+   "description": "구조 요청 전화 내용과 사고 직전 상황 보도",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "성폭력 및 상해 사건",
+   "description": "연인 간 오피스텔 내 폭행과 체포 소식 보도",
+   "count_in_pool": 69,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "산업 안전",
+   "description": "조선업 산재 사망자가 역대 최고치를 경신할 것으로 전망됨",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "금융 범죄 수사",
+   "description": "상설특검이 신한은행 수색과 관봉권 관련 검증 진행",
+   "count_in_pool": 32,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "정치 스캔들",
+   "description": "김병기 의원 공천 헌금 의혹 소환 조사 보도",
+   "count_in_pool": 93,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "정치 스캔들",
+   "description": "이 대통령, 조국혁신당 추천인 권창영 변호사를 2 차 종합 특검에 임명",
+   "count_in_pool": 68,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "정치인 출마",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "경제 정책",
+   "description": "환율 급등으로 한은이 금리 인하를 중단할 것임을 시사함",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "무역 협상",
+   "description": "관세 기습 인상과 한국과의 해결책 모색을 트럼프가 시사함",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "미국 정치",
+   "description": "트럼프 행정부의 행보가 미국 패권 약화 신호로 해석됨",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "북한 정세",
+   "description": "김정은 위원장이 북미 대화 필요성을 강조함",
+   "count_in_pool": 25,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "국제 안보",
+   "description": "트럼프가 베네수엘라 공습 성공과 마두로 체포를 발표함",
+   "count_in_pool": 33,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "국제 안보",
+   "description": "미국이 핵잠수함 등 범정부대표단을 구성해 이달말 한국 방문 예정",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "법안 통과",
+   "description": "사법 3법 등 쟁점법안이 오늘 본회의에서 강행될 예정임",
+   "count_in_pool": 25,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "AI 산업 전망",
+   "description": "일반 기업까지 AI 수요 폭발로 성장 동력이 될 것임",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "일본 개헌",
+   "description": "다카이치 내각이 전쟁 가능국으로의 개헌을 가속화할 것임",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "경제 지표",
+   "description": "해외 투자와 경상수지 흑자가 사상 최대치를 기록함",
+   "count_in_pool": 22,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "경제 지표",
+   "description": "코스피가 46 년 만에 처음으로 5000 점을 돌파하며 시장 호재 발생",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "정치 소통 방식",
+   "description": "비언어적 의사소통인 필담이 정치적 대화에 효과적임",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "유통 트렌드",
+   "description": "외국인 쇼핑 박람회로 글로벌 소비 시장이 주목받음",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "편의점 디저트 트렌드",
+   "description": "'넥스트 두쫀쿠'를 찾는 편의점들이 디저트 메뉴 개발에 공을 들임",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "소득 양극화",
+   "description": "고소득층과 저소득층 간 소비 격차 심화 현상 보도",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "주거 문제",
+   "description": "서울 전월세 상승과 주택 공급 속도전 필요성 제기",
+   "count_in_pool": 39,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "가짜 뉴스 대응",
+   "description": "영상 조작과 허위 정보 확산에 대한 사회적 경각심 필요성 제기",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 35,
+   "name": "교육 정책",
+   "description": "전문대 취업률이 4 년제보다 높아지며 격차가 커짐",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 36,
+   "name": "건강 관리",
+   "description": "성인 만성 질환 유병률 증가와 예방 필요성 제기",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 37,
+   "name": "건강 관리",
+   "description": "유전자가 수명에 미치는 영향이 커지며 생명 연장 요인 분석",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 38,
+   "name": "정신 건강",
+   "description": "순간적 충동 위험이 커져 빠른 병원 방문 필요성 제기",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 39,
+   "name": "경력 단절",
+   "description": "돌봄 노동이 일로 인정받으며 여성의 경력 지속 필요성 제기",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 40,
+   "name": "노동 분쟁",
+   "description": "파업과 맞서 싸우는 직장인의 요구가 보도됨",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 41,
+   "name": "전기차 보조금",
+   "description": "내연차 교체 시 추가 지원금 혜택 확대 소식",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 42,
+   "name": "금융 복지",
+   "description": "저신용자도 내달부터 후불 교통카드 발급이 가능해짐",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 43,
+   "name": "인사 제도",
+   "description": "2 월 27 일 주요 기관과 기업의 임원 및 직원 인사 변동 소식 보도",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 44,
+   "name": "기업 전략",
+   "description": "현대차그룹이 로봇과 소프트웨어 등 신성장 동력 확보에 나섰다",
+   "count_in_pool": 41,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 45,
+   "name": "금융 인사",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  }
+ ]
+}

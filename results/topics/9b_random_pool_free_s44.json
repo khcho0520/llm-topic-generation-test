@@ -1,0 +1,236 @@
+{
+ "seed": 44,
+ "topics": [
+  {
+   "id": 1,
+   "name": "국제 정세",
+   "description": "아랍 국가들이 이란 편을 들지 않는 이유 분석",
+   "count_in_pool": 58,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "아동 학대 의혹",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "정치인 비리 의혹",
+   "description": "딸 주애 등장만 언급된 후계자 내정설과 직책 부재 논란",
+   "count_in_pool": 35,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "정치인 비리 의혹",
+   "description": "김어준 처남 인태연이 소진공 신임 이사장에 임명됨",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "폭설 안전 주의",
+   "description": "영하 8 도까지 기온 하락으로 도로 살얼음 위험 경고",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "서울시 강북 투자",
+   "description": "강북 지역 16 조원 집중 투자로 전성시대 2.0 가동",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "배터리 산업 동향",
+   "description": "인터배터리 2026 에서 국내 업체들이 잇단 대규모 수주를 기록함",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "부동산 시장 동향",
+   "description": "토허제 적응으로 서울 아파트 거래량이 작년 말에 13% 증가함",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "미 방공무기 IFPC 투입",
+   "description": "한미 연합훈련에 첫 적용되며 방어 체계 강화",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "경제 정책",
+   "description": "전쟁 추경과 차량 제한 등 부동산·세금 최후 수단 강조",
+   "count_in_pool": 104,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "중·러 북극항로와 그린란드 작전",
+   "description": "트럼프가 중국과 러시아를 차단하며 그린란드를 접수할 계획입니다.",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "일본 내정 선언",
+   "description": "다카이치 총리가 쇼와 원년 기념으로 국가 발전과 희망을 약속함",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "버스 파업 및 임금 청구",
+   "description": "정년 연장 요구와 3000 억원 청구서 제시한 노동쟁의",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "AI 주가조작 차단",
+   "description": "종토방과 유튜브 데이터를 분석해 불법 거래를 막음",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "음주운전 도주",
+   "description": "사고 후 차량 조작하며 도주한 운전자를 시민이 추적해 체포함",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "거물 간첩 탈옥 사건",
+   "description": "사형선고 직전 도망친 이중업 간첩의 충격적 탈출 소식입니다.",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "이민단속국 총격 사건",
+   "description": "미국 미니애폴리스에서 시민에게 발포한 후 집회에 무력 대응해 논란",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "전쟁 위기",
+   "description": "두 남자의 타협 실패로 지역 분쟁이 격화될 우려가 커짐",
+   "count_in_pool": 54,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "미국 심리전",
+   "description": "베네수엘라 차베스 묘소 폭격으로 지역 정세 불안 조성",
+   "count_in_pool": 39,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "[withheld: overlaps a headline]",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "중국 지도부 선물 논란",
+   "description": "시진핑 전임자가 샤오미 폰으로 셀카 찍는 사진 공개",
+   "count_in_pool": 68,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "공무원 AI 합성 사진 유포",
+   "description": "동료 사진을 인격 모욕 목적으로 SNS 에 올린 사건입니다.",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "플랫폼 기업 대표 기소",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "[withheld: overlaps a headline]",
+   "description": "플랫폼 기업 관련 소송 제도 개선 논의가 진행됨",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "정치인 비리 의혹",
+   "description": "고병권 전 의원의 불법 행위가 드러남",
+   "count_in_pool": 39,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "연예인 탈세 의혹",
+   "description": "차은우와 모친의 200 억원 규모 불법 행위 논란",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "법원 인사",
+   "description": "조희대 대법원장과 박영재 행정처장직 사의 수용 소식입니다.",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "정치인 장례",
+   "description": "이해찬 전 총리의 사회장으로 치러지는 장례식 일정과 위원장 선임 소식입니다.",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "중국 AI 모델 전략",
+   "description": "개방형 방식으로 미국에 대한 압박 강화",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "유학생 유치 확대",
+   "description": "동명대가 상하이에 중국센터를 개설해 유학생을 본격적으로 모집함",
+   "count_in_pool": 48,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "영어유치원 경험 증가",
+   "description": "서울 학생 3 명 중 1 명이 경험하며 강남 서초 지역 절반을 넘어",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "항공 수출 체계 구축",
+   "description": "KTL 과 KAI 가 항공 분야 수출 협력을 위한 체계를 마련함",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "소비 행사",
+   "description": "새학기 아이들 용품과 옷 할인행사 진행",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  }
+ ]
+}

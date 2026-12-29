@@ -1,0 +1,145 @@
+{
+ "seed": 46,
+ "topics": [
+  {
+   "id": 1,
+   "name": "설 명절 민속시장",
+   "description": "정동길 인근 모란민속5일장 활기 넘치는 분위기",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 2,
+   "name": "교육 프로그램",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 13,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 3,
+   "name": "미군 종전 전망",
+   "description": "지상군 투입 없이 목표 달성 예상과 수주 내 종료 가능성",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "[withheld: overlaps a headline]",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 5,
+   "name": "종교 범죄",
+   "description": "통일교 관련 청탁 사건으로 법사가 징역형을 선고받은 상황",
+   "count_in_pool": 9,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 6,
+   "name": "서울 소공동 빌딩 화재",
+   "description": "게스트하우스에서 시작된 화재로 3 명이 중상을 입음",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "대통령 유족 위로",
+   "description": "이대통령이 이해찬 부의장 유가족을 위로하며 눈물을 흘린 상황",
+   "count_in_pool": 3,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 8,
+   "name": "북한 정세",
+   "description": "김정은 딸 주애가 금수산궁전에 참배하며 권력 계승 신호 보냄",
+   "count_in_pool": 33,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 9,
+   "name": "연예인 직업 논란",
+   "description": "노래자랑 출연으로 반전 직업을 공개하며 화제가 됨",
+   "count_in_pool": 3,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 10,
+   "name": "현대차 새만금 투자",
+   "description": "로봇·AI·수소 거점 구축으로 일자리 7 만명 창출 필요성",
+   "count_in_pool": 21,
+   "merged_raw_topics": 10
+  },
+  {
+   "id": 11,
+   "name": "ESS 배터리 수주 경쟁",
+   "description": "K배터리 3 사가 1 조 원 규모의 프로젝트에 집중함",
+   "count_in_pool": 5,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 12,
+   "name": "공공주택 공급",
+   "description": "남양주와 구리 등지에 1300 채를 공급하여 주거 안정화 필요성",
+   "count_in_pool": 6,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 13,
+   "name": "부동산 시장",
+   "description": "집값 상승과 보유세 부담으로 서울 아파트 매도량이 역대 최고치를 기록함",
+   "count_in_pool": 11,
+   "merged_raw_topics": 7
+  },
+  {
+   "id": 14,
+   "name": "역사 속 여성",
+   "description": "유관순 열사와 길원옥 할머니가 뉴욕타임스에 선정된 소식",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 15,
+   "name": "전두환 회고록 진실 규명",
+   "description": "광주 시민사회가 9 년 만에 정의 실현을 환영하는 상황",
+   "count_in_pool": 22,
+   "merged_raw_topics": 10
+  },
+  {
+   "id": 16,
+   "name": "편의점 경영권 분쟁",
+   "description": "세븐일레븐 대표 교체와 SPC 섹터 내정 소식",
+   "count_in_pool": 19,
+   "merged_raw_topics": 11
+  },
+  {
+   "id": 17,
+   "name": "출산 저해 요인",
+   "description": "높은 결혼 의향에도 경제적 부담으로 출산을 망설이는 청년층",
+   "count_in_pool": 33,
+   "merged_raw_topics": 10
+  },
+  {
+   "id": 18,
+   "name": "국방 정책",
+   "description": "군함 파견 결정에 여야가 신중한 입장을 보이고 있습니다",
+   "count_in_pool": 27,
+   "merged_raw_topics": 16
+  },
+  {
+   "id": 19,
+   "name": "정치권력 갈등",
+   "description": "전한길 대표가 장동혁 의원의 입장에 대해 즉각적인 답변을 요구하는 상황",
+   "count_in_pool": 777,
+   "merged_raw_topics": 233
+  },
+  {
+   "id": 20,
+   "name": "독도 역사 왜곡",
+   "description": "일본 교과서에서 독도를 일본 영토로 잘못 표기하는 문제",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "seed": 42,
+ "topics": [
+  {
+   "id": 1,
+   "name": "[withheld: overlaps a headline]",
+   "description": "현직 검사가 제기한 법률 제도의 위헌 주장이 기각됨",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "정치인 부인 자금 유용 의혹",
+   "description": "김병기 의원 아내 관련 압수수색으로 본격 수사 시작됨",
+   "count_in_pool": 26,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "정치인 공천헌금 수수 구속영장",
+   "description": "강선우·김경 등 1 억 원 수수 혐의로 영장 신청됨",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "정치인 비자금 조성 및 처벌",
+   "description": "실체 없는 명목으로 공금을 횡령한 고령자의 2 심 실형 선고",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "노인 살해 사건",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "현대차 자율주행 로봇 양산 시작",
+   "description": "CES 에서 로보틱스 최고혁신상 수상 및 1 분기 생산 개시",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "AI 인재 패권 역전",
+   "description": "최상위 연구자 절반이 중국 출신으로 기술 주도권 변화 예상됨",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "대학 연구개발 지원",
+   "description": "광운대 AI 교육혁신과 기술사업화 사업 선정으로 혁신 가속화",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "이주노동자 인권 보호",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "저신용자 후불 교통카드",
+   "description": "금융 소외 계층의 이동권 확대를 위한 정책 변화",
+   "count_in_pool": 20,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "국민건강검진 지원 확대",
+   "description": "고지혈증 및 당뇨 검사 후 첫 진료비 면제와 검사 지원 정책",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "[withheld: overlaps a headline]",
+   "description": "연휴 이후 조직 내 인사 변동과 새로운 임명 소식 안내",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "오늘의 날씨",
+   "description": "1 월 13 일 기상 정보와 생활 속 날씨 변화 안내",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "퇴직연금 개혁 요구",
+   "description": "김태일 대표가 제대로 된 퇴직연금 제도 개선을 촉구함",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "청년 일자리 부족",
+   "description": "구직자 대비 일자리 수 감소와 20 대 알바 기회 축소",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "[withheld: overlaps a headline]",
+   "description": "전세시장 활성화와 주거 공급 확대 정책",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "서울 부동산 가격 상승 전망",
+   "description": "정부 공급 신뢰도 확보 필요성 강조",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "코스피·코스닥 상승",
+   "description": "주요 지수가 장기 저점 이후 다시 상승세로 전환됨",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "관세 정책 위협",
+   "description": "트럼프가 현금인출기 비유를 통해 관세 인상 가능성을 시사함",
+   "count_in_pool": 22,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "가계부 적자 증가",
+   "description": "저금리 기조 종료와 고금리로 인한 월 이자 부담 급증",
+   "count_in_pool": 38,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "환율 및 증시 급락",
+   "description": "유가 상승과 연준 매파 신호에 따른 국내 금융 시장 변동성 확대",
+   "count_in_pool": 31,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "일본 총리 회담 요청",
+   "description": "양국 교류와 외교적 협력을 위한 정상 간 대화 재개",
+   "count_in_pool": 25,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "연인 관계 폭행 사건",
+   "description": "감정 조절 실패와 스마트워치 신고로 인한 체포 사례 분석",
+   "count_in_pool": 12,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 24,
+   "name": "금융 사기 수법",
+   "description": "ATM 수수료 회피를 위한 반복 출금 행위가 사기로 인정됨",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "성교육 강사 성희롱 및 차별",
+   "description": "겉은 극진이었으나 속은 훈계라는 성교육 현장의 위선적 사건",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "안전교육 차별 사건",
+   "description": "성희롱 피해자가 꿈과 미래를 포기한 채 사과를 받은 충격적 사례",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "학교 폭력 피해 사망 사건",
+   "description": "괴롭힘으로 숨진 학생에 대한 검찰의 징역형 구형 및 사회적 관심",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "미국 쿠팡 대표 증언 청취",
+   "description": "301 조 관세 조사로 인한 기업 파장 분석",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "특검 정국 양날의 칼",
+   "description": "정치적 견해 충돌과 사회적 갈등을 심화시키는 현상",
+   "count_in_pool": 187,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "노란봉투법 하청노동자 압박",
+   "description": "노조 탈퇴 강요와 주변 피해 우려가 대두됨",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "중동 군사 긴장 고조",
+   "description": "미국과 이란 간 핵 정찰기 및 항모 기지 보복 위협 사건",
+   "count_in_pool": 119,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "[withheld: overlaps a headline]",
+   "description": "미국과 베네수엘라 간 군사 충돌 및 정권 교체 시도 사건",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "금융인사 임명",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "셀트리온 역대 최대 영업이익",
+   "description": "바이오 기업 실적 호조와 글로벌 시장 영향력 분석",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 35,
+   "name": "K배터리 수출 기회",
+   "description": "EU 의 중국 견제 정책으로 유럽 내 배터리 시장 진출 가능성 확대",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 36,
+   "name": "반도체 수출 규제 완화",
+   "description": "중국 주문 재개와 H200 칩 생산 정상화 소식",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  }
+ ]
+}

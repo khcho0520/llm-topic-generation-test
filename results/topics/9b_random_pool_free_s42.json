@@ -1,0 +1,278 @@
+{
+ "seed": 42,
+ "topics": [
+  {
+   "id": 1,
+   "name": "아동 유인 범죄",
+   "description": "노숙인을 이용해 초등학생을 유인한 사건 발생",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "우주 데이터센터",
+   "description": "AI 전력난 해결책으로 주목받는 혁신 기술",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "은행 이자 장사",
+   "description": "역대 최대 순이익 기록한 금융권 수익 구조 변화",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "중국 뷰티 산업 급성장",
+   "description": "로레알·에스티로더 등 글로벌 기업도 시장 점유율 확보를 위해 속도를 내고 있다",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "[withheld: overlaps a headline]",
+   "description": "전년 대비 30% 성장하며 실적 급증",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "트럼프 국방예산 대폭 증액",
+   "description": "꿈의 군대 구축을 위한 막대한 재정 투입 계획 발표",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "LG 가 상속분쟁",
+   "description": "세 모녀가 1 심 패소 후 항소를 제기한 사건",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "[withheld: overlaps a headline]",
+   "description": "과거사 청산과 정의 실현을 위한 법적 절차 진행",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "지역 부동산 매물 과다 공급으로 가격 상승률 4 위 기",
+   "description": "지역 부동산 매물 과다 공급으로 가격 상승률 4 위 기록",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "미·이란 군사 충돌",
+   "description": "벙커버스터 폭탄으로 이란 탄약공격 시도",
+   "count_in_pool": 25,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "영세업자 파산",
+   "description": "전쟁으로 수출과 운송이 멈췄다",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "호르무즈 봉쇄 보험 위기",
+   "description": "해상 운송 차단으로 글로벌 보험 시장이 비상 상태에 직면함",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "사우나 푸어",
+   "description": "전쟁으로 인한 에너지 부족과 물 부족이 사우나 이용을 어렵게 함",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "AI 무기 통제 논쟁",
+   "description": "유엔과 전쟁국 간 인간 개입 필요성 대립",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "식품 가격 하락",
+   "description": "라면과 식용유 등 주요 품목 가격이 줄줄이 내리는 도미노 현상 발생",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "원·달러 환율 급등",
+   "description": "7 거래일 연속 상승하며 1460 원 수준에 근접함",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "[withheld: overlaps a headline]",
+   "description": "주요 투자 지표와 외환 시장 동향을 분석한 금융 정보입니다",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "지방간과 간암 위험 요인",
+   "description": "비만과 당뇨병이 새로운 간암 유발 인자로 확인됨",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "강원과 호남 눈폭탄",
+   "description": "연이은 폭설로 지역 교통과 생활에 큰 혼란 예상됨",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "이란 핵협상 동력 유지",
+   "description": "미국 방문 TF 구성으로 협상 추진",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "북한 미사일 생산 증대",
+   "description": "김정은이 공장 시찰하며 2.5 배 증산을 지시함",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "정신건강 플랫폼 개발",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "정당 간 선거 연대 방식 논의 부재",
+   "description": "민주당이 혁신당 요구에 9 일째 반응하지 않음",
+   "count_in_pool": 38,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "아동학대 처벌 강화",
+   "description": "생후 2 개월 아들을 학대한 아버지가 징역 4 년에 처해짐",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "미군 폭격 피해 조사",
+   "description": "잔해 속 생존자를 구한 1 인의 진화위 활동",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "[withheld: overlaps a headline]",
+   "description": "지역 경제 활성화와 금융 인프라 확충을 위한 노력",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "토스뱅크 환전 오류 보상 논란",
+   "description": "일방적 지급에 고객 불만 제기",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "오세훈 시장 시내버스 파업 제한에 노조 반발",
+   "description": "시대착오적 조치라고 주장하며",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "[withheld: overlaps a headline]",
+   "description": "미국과 중국 간 무역 분쟁이 심화되며 새로운 관세 정책이 시행됨",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "트럼프 하메네이 아들 발언",
+   "description": "베네수엘라 모델 제시하며 중동 정세 개입 우려",
+   "count_in_pool": 28,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "정치인 보좌진 폭언 논란",
+   "description": "이혜훈 측 심야 시간 불쾌한 표현 사용으로 파문",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "전한길 윤석열 절연 발언",
+   "description": "장동혁 버릴 것이라 경고하며 정치권 파문 야기",
+   "count_in_pool": 36,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "국힘당 내부 갈등",
+   "description": "한동훈 제명 논란과 막장 의총으로 인한 당내 분열 심화",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "[withheld: overlaps a headline]",
+   "description": "전직 대통령에 대한 극단적 형벌 요구가 사회적 논란을 야기함",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 35,
+   "name": "전두환 사면으로 인한 내란 재발 우려와 사면금지법 강행",
+   "description": "전두환 사면으로 인한 내란 재발 우려와 사면금지법 강행 논란",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 36,
+   "name": "사법제도 존중",
+   "description": "법관 악마화 등 부정적 여론에 대한 우려 표명",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 37,
+   "name": "정부 중수청 이원화 논란",
+   "description": "정청래 의원 비판에 대한 정부의 대응과 제도 개편 필요성",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 38,
+   "name": "공천 헌금 수수 의혹",
+   "description": "김병기 아내 경찰 출석으로 정치 자금 스캔들 심화",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 39,
+   "name": "필리핀 교도소에서 마약 투약 의혹",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  }
+ ]
+}

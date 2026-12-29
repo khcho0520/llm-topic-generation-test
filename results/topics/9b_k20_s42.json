@@ -1,0 +1,145 @@
+{
+ "seed": 42,
+ "topics": [
+  {
+   "id": 1,
+   "name": "항공사 지연 사고",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "엘베 갇힘 사고",
+   "description": "일본에서 남녀 20 명이 엘베에 갇혀 공포를 겪은 사건",
+   "count_in_pool": 2,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "[withheld: overlaps a headline]",
+   "description": "현직 검사가 제기한 법률 제도의 위헌 주장이 기각됨",
+   "count_in_pool": 11,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "울산시장 후보 확정",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 4,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "정치인 부인 자금 유용 의혹",
+   "description": "김병기 의원 아내 관련 압수수색으로 본격 수사 시작됨",
+   "count_in_pool": 35,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 6,
+   "name": "노인 살해 사건",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 18,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 7,
+   "name": "주차타워 관리인",
+   "description": "눈비 속 17 년간 시설을 지키는 노동자의 헌신과 존중 필요성",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "멸종위기 두루미 복귀",
+   "description": "전봇대 철거로 겨울철새가 돌아온 생태계 회복 사례",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "고독사 시그널 우유 배달",
+   "description": "빈집에서 발견된 우유가 고독한 노년층 생존 신호로 주목됨",
+   "count_in_pool": 11,
+   "merged_raw_topics": 9
+  },
+  {
+   "id": 10,
+   "name": "청소년 상담 사회공헌",
+   "description": "삼성금융네트웍스 생명존중 임팩트 데이 개최",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "현대차 자율주행 로봇 양산 시작",
+   "description": "CES 에서 로보틱스 최고혁신상 수상 및 1 분기 생산 개시",
+   "count_in_pool": 37,
+   "merged_raw_topics": 23
+  },
+  {
+   "id": 12,
+   "name": "가계부 적자 증가",
+   "description": "저금리 기조 종료와 고금리로 인한 월 이자 부담 급증",
+   "count_in_pool": 335,
+   "merged_raw_topics": 100
+  },
+  {
+   "id": 13,
+   "name": "일본 총리 회담 요청",
+   "description": "양국 교류와 외교적 협력을 위한 정상 간 대화 재개",
+   "count_in_pool": 29,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 14,
+   "name": "금융 사기 수법",
+   "description": "ATM 수수료 회피를 위한 반복 출금 행위가 사기로 인정됨",
+   "count_in_pool": 43,
+   "merged_raw_topics": 14
+  },
+  {
+   "id": 15,
+   "name": "학교 폭력 피해 사망 사건",
+   "description": "괴롭힘으로 숨진 학생에 대한 검찰의 징역형 구형 및 사회적 관심",
+   "count_in_pool": 34,
+   "merged_raw_topics": 8
+  },
+  {
+   "id": 16,
+   "name": "특검 정국 양날의 칼",
+   "description": "정치적 견해 충돌과 사회적 갈등을 심화시키는 현상",
+   "count_in_pool": 375,
+   "merged_raw_topics": 45
+  },
+  {
+   "id": 17,
+   "name": "금융인사 임명",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 14,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 18,
+   "name": "셀트리온 역대 최대 영업이익",
+   "description": "바이오 기업 실적 호조와 글로벌 시장 영향력 분석",
+   "count_in_pool": 15,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 19,
+   "name": "반도체 수출 규제 완화",
+   "description": "중국 주문 재개와 H200 칩 생산 정상화 소식",
+   "count_in_pool": 23,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 20,
+   "name": "북한 고체엔진 공개",
+   "description": "미국에 이란과 차별화된 독자 기술 보유 메시지 전달",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  }
+ ]
+}

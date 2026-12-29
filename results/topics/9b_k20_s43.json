@@ -1,0 +1,145 @@
+{
+ "seed": 43,
+ "topics": [
+  {
+   "id": 1,
+   "name": "반도체 기술 발전",
+   "description": "SK하이닉스가 HBM4 개발을 성공적으로 완료했습니다.",
+   "count_in_pool": 21,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 2,
+   "name": "[withheld: overlaps a headline]",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 7,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 3,
+   "name": "전립선암 생존율 급증",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "노년층 비염 치료",
+   "description": "코 막힘으로 치매 위험을 높이는 '삼백초' 활용법",
+   "count_in_pool": 3,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "극한 추위와 눈폭탄으로 공항 노숙자가 급증하는 기상 재",
+   "description": "삿포로에서 7000 명이 공항에 머물러 있습니다.",
+   "count_in_pool": 8,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 6,
+   "name": "윤석열 체포 방해 사건",
+   "description": "특검 구형 징역 10 년 선고가 TV 생중계됩니다.",
+   "count_in_pool": 99,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 7,
+   "name": "정치인 별세",
+   "description": "이해찬 전 총리가 베트남에서 심근경색으로 별세했습니다.",
+   "count_in_pool": 2,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "정치권 인사 선출",
+   "description": "친청과 친명 진영별 최고위원이 각각 당선되었습니다.",
+   "count_in_pool": 105,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 9,
+   "name": "홈플러스 사태 김병주 회장 구속영장 기각",
+   "description": "MBK 회장 구속 영장이 기각된 사건입니다.",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "미·이란 전쟁 위기",
+   "description": "이번 주말 공습 가능성으로 긴장 고조됩니다.",
+   "count_in_pool": 174,
+   "merged_raw_topics": 14
+  },
+  {
+   "id": 11,
+   "name": "호르무즈 봉쇄",
+   "description": "하루 80 척에서 2 척으로 줄어든 선박 통행이 세계 경제를 위협합니다.",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "존속폭행 가중처벌 위헌 소송",
+   "description": "형법 조항이 헌법에 위반된다는 주장으로 재판소원 제기",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "부동산 정책",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 366,
+   "merged_raw_topics": 125
+  },
+  {
+   "id": 14,
+   "name": "동물권리 및 복지",
+   "description": "햄스터가 뽑기 기계에 갇혀 스트레스를 받는 사건입니다.",
+   "count_in_pool": 3,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 15,
+   "name": "정치인 공천헌금 의혹",
+   "description": "배우자 피의자 출석으로 관여 혐의가 드러났습니다.",
+   "count_in_pool": 148,
+   "merged_raw_topics": 28
+  },
+  {
+   "id": 16,
+   "name": "자원순환 선반 운영",
+   "description": "서대문구가 쓰레기 줄이는 '이어쓰기' 시스템 도입합니다.",
+   "count_in_pool": 3,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 17,
+   "name": "눈의 흔적",
+   "description": "금주의 B컷으로 주목받는 시각적 콘텐츠입니다.",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 18,
+   "name": "사진 속 손동작 분석",
+   "description": "주먹 쥐기부터 가리키기까지 다양한 제스처 의미 해석",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "정치인 반미 행보",
+   "description": "베네수엘라 대통령이 나이키를 입고 뉴욕에서 미국을 비판했습니다.",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "수레바퀴 아래서",
+   "description": "직설적인 제목을 가진 특정 사건이나 주제를 분류할 수 없습니다.",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  }
+ ]
+}

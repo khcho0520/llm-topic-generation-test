@@ -1,0 +1,145 @@
+{
+ "seed": 44,
+ "topics": [
+  {
+   "id": 1,
+   "name": "[withheld: overlaps a headline]",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 2,
+   "name": "국제 정세",
+   "description": "아랍 국가들이 이란 편을 들지 않는 이유 분석",
+   "count_in_pool": 61,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 3,
+   "name": "아동 학대 의혹",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 14,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "정치인 비리 의혹",
+   "description": "딸 주애 등장만 언급된 후계자 내정설과 직책 부재 논란",
+   "count_in_pool": 44,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 5,
+   "name": "니파바이러스 백신 개발",
+   "description": "한국에서 3 년 뒤 임상 시험을 시작할 예정임",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 6,
+   "name": "자동차 수출 성과",
+   "description": "아반떼가 미국 시장에서 판매 400 만대 돌파하며 한국 차 역사적 기록 세움",
+   "count_in_pool": 9,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 7,
+   "name": "폭설 안전 주의",
+   "description": "영하 8 도까지 기온 하락으로 도로 살얼음 위험 경고",
+   "count_in_pool": 16,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 8,
+   "name": "소모임 지원 사업",
+   "description": "교보생명과 사랑의달팽이가 소리를 선물하는 다솜이 사업 진행",
+   "count_in_pool": 3,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 9,
+   "name": "멸종위기종 출현",
+   "description": "인천 굴포천에서 붉은가슴흰죽지가 발견되어 보호 필요성 제기",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "서울시 강북 투자",
+   "description": "강북 지역 16 조원 집중 투자로 전성시대 2.0 가동",
+   "count_in_pool": 17,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 11,
+   "name": "부동산 시장 동향",
+   "description": "토허제 적응으로 서울 아파트 거래량이 작년 말에 13% 증가함",
+   "count_in_pool": 44,
+   "merged_raw_topics": 22
+  },
+  {
+   "id": 12,
+   "name": "경제 정책",
+   "description": "전쟁 추경과 차량 제한 등 부동산·세금 최후 수단 강조",
+   "count_in_pool": 126,
+   "merged_raw_topics": 10
+  },
+  {
+   "id": 13,
+   "name": "일본 내정 선언",
+   "description": "다카이치 총리가 쇼와 원년 기념으로 국가 발전과 희망을 약속함",
+   "count_in_pool": 16,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 14,
+   "name": "버스 파업 및 임금 청구",
+   "description": "정년 연장 요구와 3000 억원 청구서 제시한 노동쟁의",
+   "count_in_pool": 21,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 15,
+   "name": "짝퉁 문화 심판대",
+   "description": "유광종이 중국 '짝퉁' 현상을 분석하는 새로운 콘텐츠입니다.",
+   "count_in_pool": 19,
+   "merged_raw_topics": 13
+  },
+  {
+   "id": 16,
+   "name": "중국 지도부 선물 논란",
+   "description": "시진핑 전임자가 샤오미 폰으로 셀카 찍는 사진 공개",
+   "count_in_pool": 378,
+   "merged_raw_topics": 66
+  },
+  {
+   "id": 17,
+   "name": "정치인 장례",
+   "description": "이해찬 전 총리의 사회장으로 치러지는 장례식 일정과 위원장 선임 소식입니다.",
+   "count_in_pool": 32,
+   "merged_raw_topics": 14
+  },
+  {
+   "id": 18,
+   "name": "주식 환율 동향",
+   "description": "2026 년 1 월 5 일 상위 종목과 환율 변동 분석입니다.",
+   "count_in_pool": 6,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 19,
+   "name": "유학생 유치 확대",
+   "description": "동명대가 상하이에 중국센터를 개설해 유학생을 본격적으로 모집함",
+   "count_in_pool": 173,
+   "merged_raw_topics": 83
+  },
+  {
+   "id": 20,
+   "name": "역사적 인물 및 사료 분석",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  }
+ ]
+}

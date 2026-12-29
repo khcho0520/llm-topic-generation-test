@@ -1,0 +1,145 @@
+{
+ "seed": 42,
+ "topics": [
+  {
+   "id": 1,
+   "name": "[withheld: overlaps a headline]",
+   "description": "사우디 대사로 임명된 전직 군인 출신 외교관의 배경과 역할 소개",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 2,
+   "name": "[withheld: overlaps a headline]",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 3,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 3,
+   "name": "아동 유인 범죄",
+   "description": "노숙인을 이용해 초등학생을 유인한 사건 발생",
+   "count_in_pool": 9,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 4,
+   "name": "코피 증상 심각성",
+   "description": "차주영 활동 중단과 1 시간 넘은 코피 경험",
+   "count_in_pool": 3,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 5,
+   "name": "한인 유산과 전통이 미국 가치임을 강조한 의회 행사 개",
+   "description": "한인의 날 기념 행사에서 한국계 미국인의 문화적 기여를 인정함",
+   "count_in_pool": 19,
+   "merged_raw_topics": 17
+  },
+  {
+   "id": 6,
+   "name": "[withheld: overlaps a headline]",
+   "description": "전년 대비 30% 성장하며 실적 급증",
+   "count_in_pool": 101,
+   "merged_raw_topics": 45
+  },
+  {
+   "id": 7,
+   "name": "LH 공공주택 공급",
+   "description": "남양주와 구리 등 신규 단지 착공으로 주거 안정화 기대",
+   "count_in_pool": 6,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 8,
+   "name": "[withheld: overlaps a headline]",
+   "description": "내달 6일부터 사전 등록 필수로 시민 혜택 확대",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 9,
+   "name": "트럼프 국방예산 대폭 증액",
+   "description": "꿈의 군대 구축을 위한 막대한 재정 투입 계획 발표",
+   "count_in_pool": 10,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 10,
+   "name": "복권 당첨 사연",
+   "description": "10 억 원 당첨자의 놀라운 행운과 이야기입니다",
+   "count_in_pool": 6,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 11,
+   "name": "LG 가 상속분쟁",
+   "description": "세 모녀가 1 심 패소 후 항소를 제기한 사건",
+   "count_in_pool": 31,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 12,
+   "name": "청와대 참모 다주택 비율 25%",
+   "description": "고위 관료들의 부동산 보유 현황이 논란이 됨",
+   "count_in_pool": 5,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 13,
+   "name": "지역 부동산 매물 과다 공급으로 가격 상승률 4 위 기",
+   "description": "지역 부동산 매물 과다 공급으로 가격 상승률 4 위 기록",
+   "count_in_pool": 16,
+   "merged_raw_topics": 7
+  },
+  {
+   "id": 14,
+   "name": "대전 자동차 공장 화재",
+   "description": "대형 사고로 중상자와 경상자가 발생한 재난 소식입니다",
+   "count_in_pool": 25,
+   "merged_raw_topics": 16
+  },
+  {
+   "id": 15,
+   "name": "미·이란 군사 충돌",
+   "description": "벙커버스터 폭탄으로 이란 탄약공격 시도",
+   "count_in_pool": 85,
+   "merged_raw_topics": 24
+  },
+  {
+   "id": 16,
+   "name": "지방간과 간암 위험 요인",
+   "description": "비만과 당뇨병이 새로운 간암 유발 인자로 확인됨",
+   "count_in_pool": 119,
+   "merged_raw_topics": 54
+  },
+  {
+   "id": 17,
+   "name": "북한 미사일 생산 증대",
+   "description": "김정은이 공장 시찰하며 2.5 배 증산을 지시함",
+   "count_in_pool": 89,
+   "merged_raw_topics": 52
+  },
+  {
+   "id": 18,
+   "name": "정당 간 선거 연대 방식 논의 부재",
+   "description": "민주당이 혁신당 요구에 9 일째 반응하지 않음",
+   "count_in_pool": 449,
+   "merged_raw_topics": 165
+  },
+  {
+   "id": 19,
+   "name": "후쿠시마 원전 폐로 지연",
+   "description": "2051 년까지 수습이 어렵다는 일본 언론 보도",
+   "count_in_pool": 3,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 20,
+   "name": "주식 방어 전략",
+   "description": "상승장에도 개미 자금이 곱버스와 커버드콜로 이동",
+   "count_in_pool": 7,
+   "merged_raw_topics": 5
+  }
+ ]
+}

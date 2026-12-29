@@ -1,0 +1,145 @@
+{
+ "seed": 44,
+ "topics": [
+  {
+   "id": 1,
+   "name": "반도체 기술 발전",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 24,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 2,
+   "name": "경제 지표",
+   "description": "코스피가 46 년 만에 처음으로 5000 점을 돌파함",
+   "count_in_pool": 57,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "글로벌 창업교육",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 3,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "국제 안보",
+   "description": "미 해군이 유가 폭등 우려에 호르무즈 해협 유조선 호송",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "언론인 명예훼손",
+   "description": "고광헌 전 사장이 방미심위 위원장 후보에 대한 명예훼손 혐의로 기소됨",
+   "count_in_pool": 4,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "부동산 정책",
+   "description": "다주택자 매각 장려와 무주택자 갭투자 허용 방안 논의",
+   "count_in_pool": 91,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 7,
+   "name": "사망자 신원 확인 지연",
+   "description": "DNA 분석 진행 중으로 피해자 가족 고통 지속",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "날씨 변화",
+   "description": "오늘 강추위와 내일 아침 기온 하락 및 낮 풀림 전망",
+   "count_in_pool": 59,
+   "merged_raw_topics": 12
+  },
+  {
+   "id": 9,
+   "name": "이커머스 경쟁",
+   "description": "최소금액 없이 빠른 배송과 1 시간 내 배달 서비스 경쟁 분석",
+   "count_in_pool": 21,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 10,
+   "name": "국제 분쟁",
+   "description": "이란과 미국의 보복 위협으로 인한 지역 안보 위기 분석",
+   "count_in_pool": 142,
+   "merged_raw_topics": 17
+  },
+  {
+   "id": 11,
+   "name": "미국 정치",
+   "description": "트럼프 대통령의 비공식적 행보와 국제 관계 영향 분석",
+   "count_in_pool": 358,
+   "merged_raw_topics": 24
+  },
+  {
+   "id": 12,
+   "name": "미성년자 성착취 생중계",
+   "description": "돌림판으로 성적 행위를 생중계한 충격적 사건 분석",
+   "count_in_pool": 4,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 13,
+   "name": "지역 경제 활성화",
+   "description": "젊은 층이 찾는 재래시장 내수 회복 사례 분석",
+   "count_in_pool": 3,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 14,
+   "name": "가상자산 투자",
+   "description": "비트코인 이후 대체 코인 투자와 수억 원 규모의 판돈 경쟁 분석",
+   "count_in_pool": 9,
+   "merged_raw_topics": 7
+  },
+  {
+   "id": 15,
+   "name": "AI 산업 성장",
+   "description": "일반 기업까지 AI 수요 폭발로 시장 확대 예상됨",
+   "count_in_pool": 83,
+   "merged_raw_topics": 17
+  },
+  {
+   "id": 16,
+   "name": "남성 육아 휴직 활성화 방안 검토 필요성",
+   "description": "남성 육아 휴직 활성화 방안 검토 필요성",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 17,
+   "name": "장애인 뉴스포츠 교실 운영",
+   "description": "중구가 올해도 장애인들을 위한 스포츠 교육 프로그램 개설",
+   "count_in_pool": 5,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 18,
+   "name": "[withheld: overlaps a headline]",
+   "description": "디지털 전환을 통한 보험 업계 새로운 일자리 창출 모델 분석",
+   "count_in_pool": 8,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 19,
+   "name": "금융 기관 인사",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 24,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 20,
+   "name": "범죄 처벌",
+   "description": "오토바이 강매와 폭행으로 숨진 10 대 가해자에게 징역형이 선고됨",
+   "count_in_pool": 66,
+   "merged_raw_topics": 1
+  }
+ ]
+}

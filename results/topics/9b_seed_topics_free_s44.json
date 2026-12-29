@@ -1,0 +1,47 @@
+{
+ "seed": 44,
+ "topics": [
+  {
+   "id": 1,
+   "name": "교통·운송",
+   "description": "도로, 철도, 항공, 해운 등 이동과 물류에 관한 뉴스",
+   "count_in_pool": 53,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "문화·예술",
+   "description": "공연, 전시, 출판, 대중문화 등 문화 활동에 관한 뉴스",
+   "count_in_pool": 246,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "날씨",
+   "description": "기온과 강수 등 일상생활에 영향을 미치는 기상 현상에 관한 뉴스",
+   "count_in_pool": 42,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "국제 분쟁",
+   "description": "국가 간 충돌과 보복 공격 가능성에 관한 뉴스",
+   "count_in_pool": 150,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "가상자산",
+   "description": "암호화폐 거래 및 시장 변동성에 관한 뉴스",
+   "count_in_pool": 45,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "건강·의료",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 457,
+   "merged_raw_topics": 1
+  }
+ ]
+}
