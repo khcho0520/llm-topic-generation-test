@@ -1,0 +1,16 @@
+numpy==2.0.2
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.6.1
+umap-learn==0.5.12
+hdbscan==0.8.44
+bertopic==0.17.4
+kiwipiepy==0.20.4
+kiwipiepy-model==0.20.0
+torch==2.13.0
+transformers==5.13.0
+requests==2.34.2
+openpyxl==3.1.5
+pyarrow==24.0.0
+tabulate==0.10.0
+pytest>=8.0
