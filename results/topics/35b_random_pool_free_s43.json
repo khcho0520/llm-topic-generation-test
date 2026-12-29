@@ -1,0 +1,250 @@
+{
+ "seed": 43,
+ "topics": [
+  {
+   "id": 1,
+   "name": "기업기술혁신",
+   "description": "전통기업의 기술 전환과 미래 전략",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "부동산세제",
+   "description": "부동산 보유세제 개편과 시장 영향 분석",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "노동쟁의",
+   "description": "항공 조종사 파업 등 노사 갈등과 산업 현안",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "중동전쟁",
+   "description": "이스라엘의 레바논 등 중동 지역 군사 충돌 현안",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "중동대피",
+   "description": "중동 위기 시 교민 대피와 국제 수송 현안",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "남북관계",
+   "description": "한반도 남북 대화·비판 등 대북 외교 현안",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "기상재해",
+   "description": "북극발 한파 등 이상기후와 국내 기상 현안",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "글로벌에너지",
+   "description": "세계 원유 수급 변화와 국제 에너지 흐름 현안",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "에너지절약",
+   "description": "연료비 폭증에 따른 절약 행동 현안",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "부패수사",
+   "description": "검사의 부동산 개발 관련 비리·공모 의혹 현안",
+   "count_in_pool": 7,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 11,
+   "name": "내란재판",
+   "description": "12·3 계엄 관련 내란죄 판결 및 형량 현안",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "범죄사건",
+   "description": "살인 등 형사 범죄 사건과 수사 관련 현안",
+   "count_in_pool": 55,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "금융사기",
+   "description": "보이스피싱 등 사기 수법과 피해 대응 현안",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "검찰개혁",
+   "description": "보완수사권 폐지 등 검찰개혁 논쟁과 자문위 동요 현안",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "정치칼럼",
+   "description": "특정 칼럼니스트의 정치·사회 비평 현안",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "국제정치",
+   "description": "각국 선거·정당 분포 등 해외 정치 현안",
+   "count_in_pool": 15,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 17,
+   "name": "정치사회",
+   "description": "정당 변화 대응과 정치개혁 등 사회 정치 이슈",
+   "count_in_pool": 89,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "사회사법",
+   "description": "인권·소년법 등 사법 제도 개편과 사회 이슈",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "정치인물",
+   "description": "선거철 특정 정치인물의 화제성·역할 부각 현안",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "인사검증",
+   "description": "장관 등 고위 공직자 인사 지명과 검증 현안",
+   "count_in_pool": 8,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 21,
+   "name": "정치수사",
+   "description": "고위 정치인 대상 공수처 수사 적법성 등 사법 현안",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "공천헌금수사",
+   "description": "공천 대가 금품 수수 관련 정치인 보좌관 수사 현안",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "사법탄핵",
+   "description": "고위 법관 탄핵소추 추진 등 사법부 정치적 현안",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "엔터연예",
+   "description": "연예인의 비위·법규위반 의혹과 수사 현안",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "유통소비",
+   "description": "유통기업의 문화콘텐츠 연계 매장 전략 등 소비 트렌드 현안",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "건강사회",
+   "description": "특정 집단의 건강·삶의 질 저하 등 사회 보건의료 현안",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "교육정책",
+   "description": "정장 교복 등 교육 현안과 교육부 정책 논의",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "환경정책",
+   "description": "수도권 쓰레기 매립 규제와 재활용 정책 전환 현안",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "경제정책",
+   "description": "총수요 진작과 퇴직연금 등 거시경제 회복 대책",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "자본시장",
+   "description": "증권거래소 정책 방향과 주식시장 활성화 현안",
+   "count_in_pool": 22,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "통화금융",
+   "description": "중앙은행의 금리 정책 방향과 시장 영향 현안",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "공정거래",
+   "description": "대기업의 부당지원·독점 등 공정거래 규제 현안",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "대이란압박",
+   "description": "미국의 이란 군사 도발 가능성과 외교 긴장 현안",
+   "count_in_pool": 28,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "관세정책",
+   "description": "미국의 글로벌 관세 발효와 보복 위협 등 통상 현안",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 35,
+   "name": "한미통상",
+   "description": "한미 간 통상·투자 마찰과 양국 경제 현안",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  }
+ ]
+}

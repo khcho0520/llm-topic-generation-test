@@ -1,0 +1,166 @@
+{
+ "seed": 42,
+ "topics": [
+  {
+   "id": 1,
+   "name": "건강의료",
+   "description": "질병·치료·건강 정보 등 보건·의료 관련 뉴스",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "중동군사전략",
+   "description": "이스라엘의 이란 군사 작전 목표·전략 변화를 다룬 뉴스",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "부동산정책영향",
+   "description": "규제·정책 압박이 지역 부동산 매물과 가격에 미치는 영향 뉴스",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "기상재해예보",
+   "description": "폭설·호우 등 기상 이변의 지역별 예보와 피해 전망 뉴스",
+   "count_in_pool": 8,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 5,
+   "name": "교통재해참사",
+   "description": "교통수단 사고로 인한 대규모 인명 피해와 참사 관련 뉴스",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "노동쟁점정책",
+   "description": "지역 교통 노조의 파업·노동권 관련 정책 갈등 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "이민국집행과잉",
+   "description": "이민국(ICE)의 과잉 집행과 인권 침해 행태를 다룬 뉴스",
+   "count_in_pool": 6,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 8,
+   "name": "관세외교협상",
+   "description": "관세 인하·인하 조건 등 국가 간 관세 협상 및 무역 보복 관련 뉴스",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "한일외교협력",
+   "description": "한·일 정상 간 우호·협력 관계 강화 외교 뉴스",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "정당갈등공방",
+   "description": "정당 지도부 간 노선·전략 갈등과 공개 충돌 뉴스",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "외교정치",
+   "description": "국가 간 외교 관계·외교적 압박 및 국제 정치 현안을 다룬 뉴스",
+   "count_in_pool": 29,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "사법정치",
+   "description": "사법제도·법관 관련 정책 및 정치적 현안을 다룬 뉴스",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "정치인사법판결",
+   "description": "정치인의 형사재판 1심 판결 결과와 유죄 범위 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "정치공격여론",
+   "description": "정치인이 상대를 공개 비판하는 정치적 공격 발언 뉴스",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "사법개혁정국",
+   "description": "형사사법制度改革 관련 입법·거부권 등 사법 정책 정국 뉴스",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "선거연대정국",
+   "description": "선거 연대·정치 세력 간 협상과 정국 현안을 다룬 뉴스",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "선거전략정국",
+   "description": "정당 간 선거 전략·투표율 극대화를 다룬 정치 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "내란재판쟁점",
+   "description": "내란죄 1심 재판의 쟁점과 예상 형량 등 사법 재판 동향 뉴스",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "특검재수사확대",
+   "description": "특검의 추가 수사 범위·기간 확대 등 사법 수사 동향 뉴스",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "마약범죄사법",
+   "description": "마약 관련 사건의 수사·재판·복역 등 마약 사법 동향 뉴스",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "공천뇌물수사",
+   "description": "공천 대가 금품 수수 의혹에 대한 경찰 수사 동향 뉴스",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "인사발령동향",
+   "description": "정부 부처·공공기관 등의 인사 발령 현황 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "외환환율동향",
+   "description": "원·달러 환율 등 외환시장 변동 추이와 원인을 다룬 뉴스",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  }
+ ]
+}

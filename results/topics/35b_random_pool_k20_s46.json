@@ -1,0 +1,145 @@
+{
+ "seed": 46,
+ "topics": [
+  {
+   "id": 1,
+   "name": "주제명",
+   "description": "완구·아기용품 인증: 카시트 등 아동 안전용품의 국제 인증·품질 검증 이슈",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "소비자 경품·표시 이슈",
+   "description": "일본 상품에 대한 허위·기만적 표시·표방 관련 소비자 경계 이슈",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "해운·물류 정책",
+   "description": "북극항로 등 해운 노선 개척·물류 정책 관련 이슈",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "에너지·원전 정책",
+   "description": "원전 재가동 등 에너지 정책 및 시민 반발 관련 이슈",
+   "count_in_pool": 7,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 5,
+   "name": "국제 이주·다문화",
+   "description": "국가 간 이주 흐름과 이주민 정책·사회 통합 이슈",
+   "count_in_pool": 14,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 6,
+   "name": "국제 범죄·치안",
+   "description": "국가 차원의 마약 조직 대응과 마약 관련 폭력·사회 혼란 이슈",
+   "count_in_pool": 5,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 7,
+   "name": "국내 정치·여야 관계",
+   "description": "여야 간 정치 현안 및 정치권 갈등 관련 이슈",
+   "count_in_pool": 216,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 8,
+   "name": "AI 정책",
+   "description": "정부 AI 전략 방향·조직 체계 등 AI 정책 현안",
+   "count_in_pool": 4,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 9,
+   "name": "노동·고용 정책",
+   "description": "산업재해·임금체불 등 노동자 권익 관련 이슈",
+   "count_in_pool": 36,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 10,
+   "name": "기업·산업 동향",
+   "description": "국내 대기업의 실적·산업별 경기 흐름 관련 이슈",
+   "count_in_pool": 70,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "주제명",
+   "description": "금융투자: 고금리·고물가 시대의 개인 투자 현상",
+   "count_in_pool": 37,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 12,
+   "name": "주제명",
+   "description": "지역 개발·인프라: 철도 지하화, 도시 재개발 등 지역 현안",
+   "count_in_pool": 20,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 13,
+   "name": "주제명",
+   "description": "사법·치안: 범죄·수사 및 사법 절차 관련 이슈",
+   "count_in_pool": 447,
+   "merged_raw_topics": 28
+  },
+  {
+   "id": 14,
+   "name": "주제명",
+   "description": "북한 사회",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "교육·입시",
+   "description": "학원 프로그램 및 입시 준비 관련 이슈",
+   "count_in_pool": 20,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 16,
+   "name": "엔터테인먼트·문화",
+   "description": "연예인 활동 및 문화 이벤트 관련 이슈",
+   "count_in_pool": 29,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 17,
+   "name": "생활문화·식생활",
+   "description": "구내식당 등 일상의 식문화와 소비 트렌드 관련 이슈",
+   "count_in_pool": 21,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 18,
+   "name": "물가·소비자 정책",
+   "description": "설 명절 등 성수기 물가 안정을 위한 정부·유통업계의 가격 대책",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "사회·일반",
+   "description": "개인 부고·사회 일반 소식 등 특정 주제에 속하지 않는 기사",
+   "count_in_pool": 32,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "이커머스·크로스보더",
+   "description": "저가 해외 직구 플랫폼의 시장 영향·규제 이슈",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  }
+ ]
+}

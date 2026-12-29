@@ -1,0 +1,145 @@
+{
+ "seed": 42,
+ "topics": [
+  {
+   "id": 1,
+   "name": "산업·안전",
+   "description": "산업 현장의 사고와 산업 안전 관리 동향",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "교육·현장",
+   "description": "학교 내 교권 침해와 교육 현장 갈등 동향",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "소비·유통",
+   "description": "소비 트렌드와 유통·소비 시장 동향",
+   "count_in_pool": 39,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "아동·보육",
+   "description": "아동 학대 방지와 입양 제도 등 아동 보호 정책 동향",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "동물보호",
+   "description": "동물 학대 방지와 동물 복지에 대한 사회적 논란 동향",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "시니어·노인",
+   "description": "고령자의 생활과 복지 관련 동향",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "주제명",
+   "description": "언론·미디어: 언론사의 인사·보도 등 언론사 내부 동향",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "인사·인사",
+   "description": "공공·민간 기관의 임원 및 공직자 인사 동향",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "주제명",
+   "description": "가계·생활경제: 가계부채와 이자 부담 등 가계 경제 동향",
+   "count_in_pool": 39,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "주제명",
+   "description": "거시경제: GDP 성장률 등 국가 경제 전반 동향",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "주제명",
+   "description": "범죄·사법: 범죄 행위로 인한 체포, 기소, 재판 등 사법 절차 관련 동향",
+   "count_in_pool": 178,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "주제명",
+   "description": "총기·대량참사: 총기 난사 등 대규모 인명 피해 사건 동향",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "주제명",
+   "description": "부동산·주거: 오피스텔·숙박시설 등 부동산 공급과 지역 상권 동향",
+   "count_in_pool": 56,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 14,
+   "name": "주제명",
+   "description": "금융·증시: 환율·주가 등 금융시장 동향",
+   "count_in_pool": 88,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 15,
+   "name": "주제명",
+   "description": "산업·기술: 기업 신기술 개발·인재 영입 등 산업 동향",
+   "count_in_pool": 142,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 16,
+   "name": "주제명",
+   "description": "선거·정치: 정치인의 출마 선언과 정당 활동 등 선거 관련 동향",
+   "count_in_pool": 222,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 17,
+   "name": "주제명",
+   "description": "다문화·이주: 이민자 유입과 다문화 사회 통합 정책 동향",
+   "count_in_pool": 3,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "주제명",
+   "description": "외교·국제안보: 국가 간 외교 갈등과 국제기구 차원의 안보 대응 동향",
+   "count_in_pool": 150,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "주제명",
+   "description": "성별·성소수자 이슈: 성희롱, 성소수자 차별 등 성별·성 정체성과 관련된 사회적 문제",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "사람 이야기",
+   "description": "특정 인물의 삶과 이야기 등 인물 중심 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  }
+ ]
+}

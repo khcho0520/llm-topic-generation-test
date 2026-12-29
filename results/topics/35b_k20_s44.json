@@ -1,0 +1,145 @@
+{
+ "seed": 44,
+ "topics": [
+  {
+   "id": 1,
+   "name": "기업·기업실적",
+   "description": "개별 기업의 매출·영업이익 등 경영 성과 동향",
+   "count_in_pool": 46,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "노동·고용",
+   "description": "연령별 고용률 등 노동시장 지표 동향",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "유통·이커머스",
+   "description": "온라인 플랫폼의 상품 판매 및 유통 시장 동향",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "여행·여가",
+   "description": "휴양지 및 관광 명소 관련 생활 정보 동향",
+   "count_in_pool": 4,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "인문·교양",
+   "description": "인체에 대한 철학적·문화적 고찰 등 교양 소양 관련 동향",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "언론·미디어",
+   "description": "언론의 보도 윤리 및 표현 관련 문제 동향",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "주제명",
+   "description": "외식·소비: 외식업계의 소비 양극화 및 외식 시장 동향",
+   "count_in_pool": 10,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 8,
+   "name": "주제명",
+   "description": "소비·라이프스타일: 명품 소비 대신 절약 경쟁 등 소비 문화 트렌드 동향",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "주제명",
+   "description": "사회·청소년: 청소년 범죄 및 사회적 일탈 현상과 대응 동향",
+   "count_in_pool": 8,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 10,
+   "name": "주제명",
+   "description": "정치·정치권: 국회의원·정당의 입법 활동 및 정치 세력 동향",
+   "count_in_pool": 150,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 11,
+   "name": "주제명",
+   "description": "경제·경제정책: 경제 현상을 정치·정책적 관점에서 분석한 논평",
+   "count_in_pool": 74,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "주제명",
+   "description": "재난·안전: 폭발음 등 비상 상황으로 인한 시민 피해와 안전 대응",
+   "count_in_pool": 22,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 13,
+   "name": "주제명",
+   "description": "에너지·인프라: 전력망 등 국가 핵심 인프라 구축 정책 동향",
+   "count_in_pool": 4,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 14,
+   "name": "주제명",
+   "description": "국제·외교·안보: 국가 간 외교 갈등 및 군사·안보 현안에 관한 동향",
+   "count_in_pool": 442,
+   "merged_raw_topics": 8
+  },
+  {
+   "id": 15,
+   "name": "주제명",
+   "description": "이주·다문화: 이주노동자의 인권·생활 지원 관련 동향",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "주제명",
+   "description": "금융·금융산업",
+   "count_in_pool": 134,
+   "merged_raw_topics": 7
+  },
+  {
+   "id": 17,
+   "name": "주제명",
+   "description": "전시·회의(MICE): 박람회·컨벤션 등 MICE 산업 운영 및 전략 동향",
+   "count_in_pool": 2,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "주제명",
+   "description": "생활·계절: 계절 꽃이나 자연 현상 등 생활 속 재미있는 이야기",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "주제명",
+   "description": "정치·인사: 전 총리 등 전직 고위 인사 별세 소식",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "[10] 행정·복지",
+   "description": "지방자치단체의 민생 지원 정책 및 행정 서비스 동향",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  }
+ ]
+}

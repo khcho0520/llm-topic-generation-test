@@ -1,0 +1,145 @@
+{
+ "seed": 46,
+ "topics": [
+  {
+   "id": 1,
+   "name": "미중 패권",
+   "description": "대만·관세·AI를 둘러싼 미중 전략 경쟁",
+   "count_in_pool": 74,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 2,
+   "name": "트럼프 관세",
+   "description": "트럼프의 상호관세 인상이 한국에 미친 충격",
+   "count_in_pool": 34,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "환율 고공",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 62,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "유가 급등",
+   "description": "중동발 공급망 쇼크로 국제유가·물가 요동",
+   "count_in_pool": 68,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 5,
+   "name": "중동 전쟁",
+   "description": "미국·이스라엘의 이란 공격과 확전 위기",
+   "count_in_pool": 53,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "한중외교",
+   "description": "한중 정상회담과 북핵 중재 외교",
+   "count_in_pool": 27,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 7,
+   "name": "윤석열 재판",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "부동산 정책",
+   "description": "다주택자 규제와 집값·전월세 상승 대응",
+   "count_in_pool": 131,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 9,
+   "name": "치매 예방",
+   "description": "독서·운동·식습관이 치매 위험에 미치는 영향",
+   "count_in_pool": 32,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 10,
+   "name": "교육 정책",
+   "description": "의대 증원·무상교육·등록금·입시 제도 변화",
+   "count_in_pool": 62,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 11,
+   "name": "퇴직연금",
+   "description": "퇴직연금 의무화와 노후 소득 보장 개혁",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "추경·재정",
+   "description": "조기 추경 편성과 민생지원금 지급 논의",
+   "count_in_pool": 29,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "사법개혁",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 71,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 14,
+   "name": "일본 정치",
+   "description": "다카이치 압승과 전쟁 가능 국가 개헌 논의",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "공천 헌금",
+   "description": "김병기·강선우 공천헌금 의혹과 정치권 수사",
+   "count_in_pool": 96,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 16,
+   "name": "노동 안전",
+   "description": "산업재해·과로사·직장 내 폭언과 갑질",
+   "count_in_pool": 76,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 17,
+   "name": "지방선거",
+   "description": "서울시장·대구시장 등 지방선거 공천 경쟁",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "기업 실적",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 53,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "베네수엘라",
+   "description": "트럼프의 베네수엘라 마두로 체포와拉美 패권",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "국힘 내분",
+   "description": "한동훈 제명과 장동혁 단식 등 국민의힘 분열",
+   "count_in_pool": 44,
+   "merged_raw_topics": 1
+  }
+ ]
+}

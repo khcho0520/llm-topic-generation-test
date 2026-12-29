@@ -1,0 +1,243 @@
+{
+ "seed": 46,
+ "topics": [
+  {
+   "id": 1,
+   "name": "에너지·원전 정책",
+   "description": "원전 재가동 등 에너지 정책 및 시민 반발 관련 이슈",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "국제 이주·다문화",
+   "description": "국가 간 이주 흐름과 이주민 정책·사회 통합 이슈",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "미국 이민정책",
+   "description": "ICE 단속 과정의 논란 및 이민 집행 정책 이슈",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "일본 정치",
+   "description": "일본 총선 등 일본 국내 정치 현안 관련 이슈",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "국내 정치·여야 관계",
+   "description": "여야 간 정치 현안 및 정치권 갈등 관련 이슈",
+   "count_in_pool": 203,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "노동·고용 정책",
+   "description": "산업재해·임금체불 등 노동자 권익 관련 이슈",
+   "count_in_pool": 28,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "산업 안전·재난",
+   "description": "공장 화재 등 산업 현장 사고와 생산 차질 관련 이슈",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "기업·산업 동향",
+   "description": "국내 대기업의 실적·산업별 경기 흐름 관련 이슈",
+   "count_in_pool": 70,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "주제명",
+   "description": "금융투자: 고금리·고물가 시대의 개인 투자 현상",
+   "count_in_pool": 32,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "주제명",
+   "description": "명품·고급 자산: 고가 명품·수퍼카 등 프리미엄 자산 거래 및 컬처 이슈",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "주제명",
+   "description": "지역 개발·인프라: 철도 지하화, 도시 재개발 등 지역 현안",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "주제명",
+   "description": "과학기술·연구개발: 대학·연구机构的 기술 개발 및 연구 성과 관련 이슈",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "주제명",
+   "description": "글로벌 테크 기업: 엔비디아 등 해외 기업 동향 및 투자 이슈",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "주제명",
+   "description": "부동산 정책: 아파트 분양 등 부동산 공급·시장 동향 관련 이슈",
+   "count_in_pool": 26,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "주제명",
+   "description": "인사·채용 정책: 공무원 임용 등 공공부문 인사·채용 관련 이슈",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "주제명",
+   "description": "거시경제 정책: 환율, 금리 등 국내 거시경제 정책 이슈",
+   "count_in_pool": 28,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "주제명",
+   "description": "의료·건강 정책: 요양시설 연명치료 등 의료 현장의 윤리·정책 이슈",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "주제명",
+   "description": "관광·항공: 무비자 정책 등 항공 수요 및 관광 산업 동향 이슈",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "주제명",
+   "description": "안보·국방: 드론사령부 해체 등 군사·안보 정책 및 조직 개편 이슈",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "주제명",
+   "description": "소비자 보호·유통 규제: 짝퉁·허위광고 등 소비자 권익 침해 및 단속 이슈",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "주제명",
+   "description": "기후·환경: 이상기후 및 기상 이변 관련 이슈",
+   "count_in_pool": 20,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "주제명",
+   "description": "국제 분쟁·인도주의: 전쟁·무력 충돌로 인한 인도적 위기 및 민간인 피해 관련 이슈",
+   "count_in_pool": 38,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "주제명",
+   "description": "외교·국제관계: 국가 간 외교적 갈등 및 국제 정치적 대립 이슈",
+   "count_in_pool": 77,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "주제명",
+   "description": "무역·통상 정책: 관세, 통상 분쟁 등 국제 무역 관련 이슈",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "주제명",
+   "description": "사법·치안: 범죄·수사 및 사법 절차 관련 이슈",
+   "count_in_pool": 120,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "주제명",
+   "description": "미국 정치: 미국 대통령·연방정부 정치 현안 및 사법 수사 관련 이슈",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "주제명",
+   "description": "북한 사회",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "교육·입시",
+   "description": "학원 프로그램 및 입시 준비 관련 이슈",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "보험·금융상품",
+   "description": "보험 상품의 할인·약관 개선 등 보험업 경영 이슈",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "엔터테인먼트·문화",
+   "description": "연예인 활동 및 문화 이벤트 관련 이슈",
+   "count_in_pool": 28,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "생활문화·식생활",
+   "description": "구내식당 등 일상의 식문화와 소비 트렌드 관련 이슈",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "자동차·모빌리티",
+   "description": "자동차 관리·운전 정보 등 자동차 생활 관련 이슈",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "물가·소비자 정책",
+   "description": "설 명절 등 성수기 물가 안정을 위한 정부·유통업계의 가격 대책",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "사회·일반",
+   "description": "개인 부고·사회 일반 소식 등 특정 주제에 속하지 않는 기사",
+   "count_in_pool": 32,
+   "merged_raw_topics": 1
+  }
+ ]
+}

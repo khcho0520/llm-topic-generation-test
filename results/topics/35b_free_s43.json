@@ -1,0 +1,264 @@
+{
+ "seed": 43,
+ "topics": [
+  {
+   "id": 1,
+   "name": "칼럼논평",
+   "description": "특정 사회·정치 현안에 대한 저널리스트의 직설적 논평·사설 뉴스",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "항공안전",
+   "description": "항공기 운항 관련 안전사고·지연 등 항공 안전 현안을 다룬 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "인간소통",
+   "description": "개인의 이야기와 인간미를 다룬 휴먼인터뷰 뉴스를 다룬 뉴스",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "건강의료",
+   "description": "의약품·질병 등 건강과 의료 관련 현안을 다룬 뉴스",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "기업경영",
+   "description": "기업의 제품·브랜드 전략 등 경영 활동을 다룬 뉴스",
+   "count_in_pool": 63,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "인사발령",
+   "description": "기업·기관 등의 임원 및 수장 인사와 보직 발표 뉴스를 다룬 뉴스",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "AI기술활용",
+   "description": "인공지능 기술의 산업·일상 적용 사례를 다룬 뉴스",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "경제양극화",
+   "description": "AI·기술 변화에 따른 노동-자본 간 소득 분배 불균형을 다룬 뉴스",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "노동노사",
+   "description": "기업과 노동조합 간의 임금·교섭 등 노사 갈등을 다룬 뉴스",
+   "count_in_pool": 22,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "법제입법",
+   "description": "여야 간 법안 처리를 둘러싼 국회 입법 갈등을 다룬 뉴스",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "기상날씨",
+   "description": "기온·일교차 등 일기예보와 기상 정보를 다룬 뉴스",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "안전사고",
+   "description": "안전과 관련된 사고·참사 및 대응을 다룬 뉴스",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "폭력범죄",
+   "description": "폭행·상해 등 개인 간 폭력 범죄에 대한 수사·재판 뉴스를 다룬 뉴스",
+   "count_in_pool": 23,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "성범죄대응",
+   "description": "성추행·성폭력 등 성범죄에 대한 제재와 피해자 보호 뉴스를 다룬 뉴스",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "사기범죄",
+   "description": "사기·편취 등 범죄 행위에 대한 수사·재판 뉴스를 다룬 뉴스",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "금융범죄",
+   "description": "주가조작 등 금융 관련 범죄에 대한 수사·재판 뉴스를 다룬 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "정당정치",
+   "description": "정당 내부의 당규·징계·당내 갈등 등 정당 동향을 다룬 뉴스",
+   "count_in_pool": 76,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "선거정당",
+   "description": "정당 공천·선거 후보 확정 등 선거 동향을 다룬 뉴스",
+   "count_in_pool": 25,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "정치인재판",
+   "description": "전직·현직 정치인에 대한 형사 재판 동향을 다룬 뉴스",
+   "count_in_pool": 22,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "정치수사",
+   "description": "정치 관련 비리·개입 의혹에 대한 수사 뉴스를 다룬 뉴스",
+   "count_in_pool": 63,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "사법제도",
+   "description": "사법 체계와 법제도의 변화·개혁을 다룬 뉴스",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "청년고용",
+   "description": "청년 실업·취업 현황과 고용 구조를 다룬 뉴스",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "노동권확대",
+   "description": "돌봄노동의 경력보장 등 노동자의 권익·작업환경 개선 뉴스를 다룬 뉴스",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "가계부채",
+   "description": "가계 부채 규모와 증가 추이 등 가계 금융 부담 뉴스를 다룬 뉴스",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "금융통화",
+   "description": "한국은행 금통위의 금리 결정 등 통화정책 뉴스를 다룬 뉴스",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "교통복지",
+   "description": "저신용자 등 취약계층의 교통 접근성 확대 등 교통 복지와惠民 정책을 다룬 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "경제동향",
+   "description": "지역경제·소비 등 경제 지표와 흐름을 다룬 뉴스",
+   "count_in_pool": 46,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "소비생활",
+   "description": "소비자의 쇼핑·소비 행태와 관련 현안을 다룬 뉴스",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "주식시장",
+   "description": "주식시장 지수 동향과 증시 흐름을 다룬 뉴스",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "무역통상",
+   "description": "국가 간 관세·무역 합의 등 통상 현안을 다룬 뉴스",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "국제정치",
+   "description": "전쟁·외교·국제관계 등 국제 현안을 다룬 뉴스",
+   "count_in_pool": 150,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "재정정책",
+   "description": "정부 예산·추경 등 재정 운용과 지출 정책을 다룬 뉴스",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "부동산정책",
+   "description": "부동산 가격 안정·공급 확대 등 부동산 관련 정책을 다룬 뉴스",
+   "count_in_pool": 37,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "에너지정책",
+   "description": "유가 등 에너지 가격 결정·요금 제도 관련 뉴스를 다룬 뉴스",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 35,
+   "name": "교육정책",
+   "description": "교육 제도·시험·입시 등 교육 현안을 다룬 뉴스",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 36,
+   "name": "사회정책",
+   "description": "국민연금·복지 등 사회보장 제도와 정책을 다룬 뉴스",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 37,
+   "name": "스타트업지원",
+   "description": "창업보육·액셀러레이터 등 스타트업 지원 정책을 다룬 뉴스",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "seed": 43,
+ "topics": [
+  {
+   "id": 1,
+   "name": "노동고용",
+   "description": "취업자 증가 둔화와 청년 경제활동 포기 현상",
+   "count_in_pool": 7,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 2,
+   "name": "보수경제사상",
+   "description": "한국 보수 진영의 반시장·반기업 성향 비평 현안",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 3,
+   "name": "미영토야욕",
+   "description": "미국이 그린란드 등 타국 영토에 대한 영유권 야욕 현안",
+   "count_in_pool": 7,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "기업기술혁신",
+   "description": "전통기업의 기술 전환과 미래 전략",
+   "count_in_pool": 16,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 5,
+   "name": "기업정신",
+   "description": "현장 경험으로 배운 품질 경영 이념과 세습 경영의 모범 사례",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "사이버학폭",
+   "description": "앱·온라인 플랫폼을 이용한 디지털 범죄와 학교폭력 현안",
+   "count_in_pool": 3,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 7,
+   "name": "해협안보분담",
+   "description": "호르무즈 해협 방어를 이용 국가에 분담하는 안보 부담 현안",
+   "count_in_pool": 5,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 8,
+   "name": "에너지가격제",
+   "description": "정유사·주유소 대상 석유 최고가격제 시행과 적용 범위 논의",
+   "count_in_pool": 9,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 9,
+   "name": "외환위기",
+   "description": "원·달러 환율 급등 등 외환시장 충격 현안",
+   "count_in_pool": 9,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 10,
+   "name": "디지털화폐",
+   "description": "국고금 디지털화폐 집행과 스테이블코인 제도화 전략",
+   "count_in_pool": 2,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "부동산세제",
+   "description": "부동산 보유세제 개편과 시장 영향 분석",
+   "count_in_pool": 16,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 12,
+   "name": "지역통합법",
+   "description": "대구·경북 행정통합 법안의 국회 처리 일정과 절차 논의 현안",
+   "count_in_pool": 9,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 13,
+   "name": "정치사회",
+   "description": "정당 변화 대응과 정치개혁 등 사회 정치 이슈",
+   "count_in_pool": 792,
+   "merged_raw_topics": 303
+  },
+  {
+   "id": 14,
+   "name": "한류문화",
+   "description": "K팝 등 한류 아티스트의 글로벌 수상·성과 현안",
+   "count_in_pool": 12,
+   "merged_raw_topics": 9
+  },
+  {
+   "id": 15,
+   "name": "대이란압박",
+   "description": "미국의 이란 군사 도발 가능성과 외교 긴장 현안",
+   "count_in_pool": 94,
+   "merged_raw_topics": 34
+  },
+  {
+   "id": 16,
+   "name": "유조선나포",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 9,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 17,
+   "name": "연준정치개입",
+   "description": "연준 의장이 정치 세력의 금리 정책 압박·수사를 폭로한 현안",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "남성불임질환",
+   "description": "남성 불임의 정계정맥류 원인·치료 등 남성 건강 현안",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "미성년채권무효",
+   "description": "미성년자에게 채무를 부담시키고 강제집행한 행위의 법적 무효 판례",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "기업에너지절약",
+   "description": "삼성그룹 전 사업장 에너지 절약 모드 돌입",
+   "count_in_pool": 4,
+   "merged_raw_topics": 1
+  }
+ ]
+}

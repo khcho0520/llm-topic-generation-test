@@ -1,0 +1,243 @@
+{
+ "seed": 46,
+ "topics": [
+  {
+   "id": 1,
+   "name": "미중 패권",
+   "description": "대만·관세·AI를 둘러싼 미중 전략 경쟁",
+   "count_in_pool": 42,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "AI 혁신",
+   "description": "AI 기술이 금융·산업·일터를 바꾸는 흐름",
+   "count_in_pool": 32,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "트럼프 관세",
+   "description": "트럼프의 상호관세 인상이 한국에 미친 충격",
+   "count_in_pool": 34,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "환율 고공",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 35,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "코스피 폭등",
+   "description": "코스피 사상 첫 5000 돌파와 증시 대기록",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "유가 급등",
+   "description": "중동발 공급망 쇼크로 국제유가·물가 요동",
+   "count_in_pool": 37,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "물가 상승",
+   "description": "식품·외식·프랜차이즈 가격 인상 러시",
+   "count_in_pool": 31,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "중동 전쟁",
+   "description": "미국·이스라엘의 이란 공격과 확전 위기",
+   "count_in_pool": 53,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "한중외교",
+   "description": "한중 정상회담과 북핵 중재 외교",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "북핵·북중",
+   "description": "김정은의 핵개발과 북중러 밀착",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "윤석열 재판",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "부동산 정책",
+   "description": "다주택자 규제와 집값·전월세 상승 대응",
+   "count_in_pool": 57,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "소비 양극화",
+   "description": "K자 소비 현상과 고물가 속 절약 경쟁",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "가계 빚",
+   "description": "가계부채 증가와 저신용자 대출 부담 심화",
+   "count_in_pool": 48,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "청년 고용",
+   "description": "청년 실업·고용 한파와 일자리 부족",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "치매 예방",
+   "description": "독서·운동·식습관이 치매 위험에 미치는 영향",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "건강 관리",
+   "description": "만성질환·비만·당뇨 등 건강 이슈와 의료비",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "전기차 정책",
+   "description": "내연차에서 전기차 전환 시 보조금 확대",
+   "count_in_pool": 29,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "교육 정책",
+   "description": "의대 증원·무상교육·등록금·입시 제도 변화",
+   "count_in_pool": 33,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "퇴직연금",
+   "description": "퇴직연금 의무화와 노후 소득 보장 개혁",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "추경·재정",
+   "description": "조기 추경 편성과 민생지원금 지급 논의",
+   "count_in_pool": 29,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "사법개혁",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 41,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "민주당 합당",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 30,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "일본 정치",
+   "description": "다카이치 압승과 전쟁 가능 국가 개헌 논의",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "김건희 특검",
+   "description": "김건희 주가조작·여론조사 등 특검 수사",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "특검 수사",
+   "description": "종합특검·상설특검의 압수수색과 기소",
+   "count_in_pool": 38,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "공천 헌금",
+   "description": "김병기·강선우 공천헌금 의혹과 정치권 수사",
+   "count_in_pool": 51,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "이혜훈 의혹",
+   "description": "이혜훈 폭언·갑질·부정청약 의혹과 청문회",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "노동 안전",
+   "description": "산업재해·과로사·직장 내 폭언과 갑질",
+   "count_in_pool": 40,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "노사 갈등",
+   "description": "노란봉투법·성과급·임단협 등 노사 분쟁",
+   "count_in_pool": 22,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "지방선거",
+   "description": "서울시장·대구시장 등 지방선거 공천 경쟁",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "기업 실적",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 53,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "베네수엘라",
+   "description": "트럼프의 베네수엘라 마두로 체포와拉美 패권",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "국힘 내분",
+   "description": "한동훈 제명과 장동혁 단식 등 국민의힘 분열",
+   "count_in_pool": 44,
+   "merged_raw_topics": 1
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "seed": 46,
+ "topics": [
+  {
+   "id": 1,
+   "name": "기업전략",
+   "description": "친환경·신약 등 고부가 사업 영역 확장과 포트폴리오 전환 동향",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "건강의료",
+   "description": "건강 관리·질병 예방 등 보건·의료 관련 동향",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "논평사설",
+   "description": "특정 사회 현상을 직설적으로 논평하는 사설·칼럼 동향",
+   "count_in_pool": 31,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "산업기술",
+   "description": "AI 등 산업 현장의 기술 혁신과 변화 동향",
+   "count_in_pool": 22,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "국제정치",
+   "description": "국가 리더의 외교·안보 관련 발언과 국제 관계 동향",
+   "count_in_pool": 149,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "산업재해",
+   "description": "사업장 내 사고로 인한 근로자 사망·부상 동향",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "사회범죄",
+   "description": "보복 대행 등 개인 신변 위협·약자 괴롭힘 사건 동향",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "금융사기",
+   "description": "불법 사금융 등 금융 범죄 수사·재판 동향",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "사법재판",
+   "description": "내란 등 중대 범죄에 대한 재판·형량 동향",
+   "count_in_pool": 34,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "형사재판",
+   "description": "경미한 범죄의 항소심 판단 등 개별 형사 사건 재판 동향",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "정치입법",
+   "description": "국회의원 관련 수사·소환 등 정치권 동향",
+   "count_in_pool": 84,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "사법입법",
+   "description": "재판소원법 등 법률 보완·정비 요구와 사법 제도 개선 동향",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "사법입법",
+   "description": "법 왜곡죄 등 법률 조항의 위헌성 논란과 제도 개선 동향",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "검경개혁",
+   "description": "검찰 수사권 조정 등 검경 관계 제도 개편 동향",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "인사발령",
+   "description": "정부·공공기관·기업의 주요 보직 인사 동향",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "기관수사",
+   "description": "고위공직자 기밀누설 등 공직자 비리에 대한 수사 동향",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "정당윤리",
+   "description": "탈당党员的 제명 등 정당 내부 윤리 처분 동향",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "노사교섭",
+   "description": "공공기관의 하청 노동자 교섭 회피와 노조권 침해 동향",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "교육입학",
+   "description": "대학 정시 경쟁률 등 입시·진학 동향",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "교육정책",
+   "description": "대학 등록금 산정 등 고등교육 관련 정책 현안 동향",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "선거정국",
+   "description": "후보 등록·경선 등 선거 일정과 정당 전략 동향",
+   "count_in_pool": 56,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "증시동향",
+   "description": "국내 증시 시가총액 변화와 주도 종목 동향",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "노동고용",
+   "description": "청년 실업 증가와 고용률 하락 등 노동시장 동향",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "날씨기상",
+   "description": "기온·일교차 등 일기예보와 기상 동향",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "공급망",
+   "description": "원자재 수급 불안과 산업 공급망 교란 동향",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "무역통상",
+   "description": "미국과의 관세 협상 등 통상 마찰과 교역 압박 동향",
+   "count_in_pool": 25,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "기업실적",
+   "description": "특정 기업의 매출·영업이익 등 경영 성과 동향",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "기업문화",
+   "description": "성과급 등 기업 내부 보상과 직원 반응 동향",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "스타트업",
+   "description": "벤처 인증·지원 프로그램 선정 등 창업·벤처 기업 동향",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "부동산정책",
+   "description": "사업자 대출의 주택 구매 전용과 자진 상환 등 부동산 금융 규제 동향",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "부동산정치",
+   "description": "대통령의 부동산 정책 강조와 정당 차원의 정책 경쟁 동향",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "부동산가계",
+   "description": "부동산 가격 상승과 가계 금융 부담 동향",
+   "count_in_pool": 30,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "연금복지",
+   "description": "국민연금 등 공적연금 지급액 인상 등 복지 동향",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "정책제도",
+   "description": "정부 보조금 등 정책 변화와 제도 개편 동향",
+   "count_in_pool": 25,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 35,
+   "name": "사회정책",
+   "description": "저출산·성평등 등 사회적 이슈와 정책 방향 동향",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 36,
+   "name": "환율쇼크",
+   "description": "전쟁발 유가 급등과 환율 동반 상승 등 대외 충격 동향",
+   "count_in_pool": 11,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 37,
+   "name": "경제지표",
+   "description": "성장률 등 거시경제 지표와 경기 동향",
+   "count_in_pool": 26,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 38,
+   "name": "소비유통",
+   "description": "특정 상품군의 할인·프로모션 등 소비 트렌드 동향",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  }
+ ]
+}

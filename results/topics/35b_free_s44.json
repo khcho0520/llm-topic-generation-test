@@ -1,0 +1,180 @@
+{
+ "seed": 44,
+ "topics": [
+  {
+   "id": 1,
+   "name": "기업·기업실적",
+   "description": "개별 기업의 매출·영업이익 등 경영 성과 동향",
+   "count_in_pool": 46,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "노동·고용",
+   "description": "연령별 고용률 등 노동시장 지표 동향",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "유통·이커머스",
+   "description": "온라인 플랫폼의 상품 판매 및 유통 시장 동향",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "인문·교양",
+   "description": "인체에 대한 철학적·문화적 고찰 등 교양 소양 관련 동향",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "언론·미디어",
+   "description": "언론의 보도 윤리 및 표현 관련 문제 동향",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "주제명",
+   "description": "외식·소비: 외식업계의 소비 양극화 및 외식 시장 동향",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "주제명",
+   "description": "소비·라이프스타일: 명품 소비 대신 절약 경쟁 등 소비 문화 트렌드 동향",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "주제명",
+   "description": "정치·정치권: 국회의원·정당의 입법 활동 및 정치 세력 동향",
+   "count_in_pool": 149,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "주제명",
+   "description": "경제·경제정책: 경제 현상을 정치·정책적 관점에서 분석한 논평",
+   "count_in_pool": 74,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "주제명",
+   "description": "산업·안전: 산업현장의 안전사고 및 산업재해 관련 동향",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "주제명",
+   "description": "재난·안전: 폭발음 등 비상 상황으로 인한 시민 피해와 안전 대응",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "주제명",
+   "description": "사법·재판: 법원의 재판 결과 및 사법 절차 동향",
+   "count_in_pool": 104,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "주제명",
+   "description": "치안·수사: 범죄 검거 및 경찰 집행 활동 동향",
+   "count_in_pool": 57,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "주제명",
+   "description": "부동산·주거: 아파트 등 부동산 시장 가격 및 거래 동향",
+   "count_in_pool": 36,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "주제명",
+   "description": "기술·IT: ICT 기술 활용 서비스 및 디지털 혁신 동향",
+   "count_in_pool": 20,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "주제명",
+   "description": "날씨·기상: 일일 날씨 예보 및 기상 동향 정보",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "주제명",
+   "description": "건강·의료: 건강 관리 및 질병 예방에 관한 연구·정보 동향",
+   "count_in_pool": 29,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "주제명",
+   "description": "국제·외교·안보: 국가 간 외교 갈등 및 군사·안보 현안에 관한 동향",
+   "count_in_pool": 179,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "주제명",
+   "description": "인사·인사발령: 정부·기업 등의 주요 보직 인사 및 임명 동향",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "주제명",
+   "description": "교육·대학: 대학 입시 및 교육 정책 동향",
+   "count_in_pool": 28,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "주제명",
+   "description": "노동·노조: 기업 내 노조 활동 및 노사 관계 동향",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "주제명",
+   "description": "브랜드·마케팅: 브랜드 대상 선정 및 기업 브랜드 가치 동향",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "주제명",
+   "description": "금융·금융산업",
+   "count_in_pool": 64,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "주제명",
+   "description": "생활·계절: 계절 꽃이나 자연 현상 등 생활 속 재미있는 이야기",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "[10] 행정·복지",
+   "description": "지방자치단체의 민생 지원 정책 및 행정 서비스 동향",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  }
+ ]
+}

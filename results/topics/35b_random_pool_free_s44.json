@@ -1,0 +1,215 @@
+{
+ "seed": 44,
+ "topics": [
+  {
+   "id": 1,
+   "name": "기업법제",
+   "description": "쿠팡 집단소송제 등 기업 규제·법 개정 관련 소식",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "군정동향",
+   "description": "군 인사·기율 위반 등 군 내부 소식",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "문화비평",
+   "description": "중국 사회·문화 현상을 한자·컬럼 형식으로 분석한 소식",
+   "count_in_pool": 9,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "사회단신",
+   "description": "개인 부고·승진·수상 등 개인 동향 소식",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "인사발령",
+   "description": "정부 부처·공공기관 등의 주요 보직 인사 소식",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "사회재난",
+   "description": "화재·붕괴 등 대형 사고와 피해 소식",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "커뮤니티",
+   "description": "온라인 커뮤니티에서 화제된 개인 경험·토론",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "생활경제",
+   "description": "물가·소비·할인 등 생활 밀착형 경제 소식",
+   "count_in_pool": 53,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "지역행정",
+   "description": "지자체의 명절·생활 밀착형 민원·서비스 소식",
+   "count_in_pool": 12,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 10,
+   "name": "지역정치",
+   "description": "지방 자치·행정구역 개편 등 지역 정치 현안 소식",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "거시경제",
+   "description": "세계·국내 성장률 등 거시 경제지표 전망 소식",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "정보·안보",
+   "description": "국가정보원 등의 정보분석·테러 등 안보 소식",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "정치",
+   "description": "정부·대통령의 정책 지시 및 정치권 소식",
+   "count_in_pool": 167,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "국제외교",
+   "description": "국가 간 외교관계·국제정세 관련 소식",
+   "count_in_pool": 143,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "무역·통상",
+   "description": "국가 간 관세·무역합의 등 통상 정책 및 마찰 소식",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "관광·여행",
+   "description": "입국·관광객 동향 및 관광 관련 소식",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "날씨",
+   "description": "기상 이변 및 일기예보 관련 소식",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "환경",
+   "description": "폐기물 감축·재활용 등 환경 정책 및 실천 소식",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "과학기술",
+   "description": "우주·원자력 등 과학기술 연구개발 소식",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "교육",
+   "description": "대학·학교 간 교육 협력 및 학술 교류 소식",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "산업",
+   "description": "기업 간 수출·기술 협력 등 산업계 소식",
+   "count_in_pool": 60,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "창업·비즈니스",
+   "description": "창업 지원·투자·사업 기회 관련 소식",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "기업사회공헌",
+   "description": "기업의 사회공헌·CSR 활동 관련 소식",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "자동차",
+   "description": "자동차 신차 출시·디자인 등 자동차 산업 소식",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "식품신제품",
+   "description": "식품 기업의 신제품 출시·판촉 등 외식·식품 산업 소식",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "사회",
+   "description": "사건·사고 및 법률 관련 소식",
+   "count_in_pool": 147,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "건강",
+   "description": "의료·건강 정보 및 질병 예방 관련 소식",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "부동산",
+   "description": "부동산 정책·시장 동향 및 주택 관련 소식",
+   "count_in_pool": 46,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "금융시장",
+   "description": "주식·환율 등 금융시장 동향 및 시황 소식",
+   "count_in_pool": 61,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "노동·취업",
+   "description": "채용·근로·고용 등 노동시장 관련 소식",
+   "count_in_pool": 26,
+   "merged_raw_topics": 1
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "seed": 45,
+ "topics": [
+  {
+   "id": 1,
+   "name": "한중 외교 관계",
+   "description": "한중 정상회담과 북핵 중재 등 한국과 중국의 외교 동향",
+   "count_in_pool": 45,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 2,
+   "name": "트럼프 관세 정책",
+   "description": "트럼프의 상호관세 인상과 한국에 대한 무역 압박",
+   "count_in_pool": 83,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 3,
+   "name": "미·이란 전쟁",
+   "description": "미국과 이란 간 군사 충돌과 중동 긴장 고조 상황",
+   "count_in_pool": 71,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "청년 고용·교육",
+   "description": "청년 실업·고용 한파와 대학 등록금·교육 정책 이슈",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "건강·의료",
+   "description": "치매 예방·암 생존율 등 건강 정보와 의료비 부담 이슈",
+   "count_in_pool": 33,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "전월세·주거",
+   "description": "서울 아파트 전월세 급등과 주거 안정 정책 필요성",
+   "count_in_pool": 72,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 7,
+   "name": "물가·생활경제",
+   "description": "항공권·식료품 등 생활 물가 상승과 소비 위축 양상",
+   "count_in_pool": 81,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 8,
+   "name": "전기·에너지 정책",
+   "description": "유류세 인하·전기요금 개편 등 에너지 정책과 대응",
+   "count_in_pool": 38,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "퇴직연금·금융",
+   "description": "퇴직연금 의무화와 금융 상품·대출 정책 변화",
+   "count_in_pool": 43,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "기업 실적·노사",
+   "description": "삼성전자 등 기업 실적과 노조 파업 등 노사 관계",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "노동권 보호",
+   "description": "노란봉투법·일하는사람기본법 등 노동자 권리 관련 논의",
+   "count_in_pool": 41,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "AI 기술 경쟁",
+   "description": "AI 반도체·로보틱스 등 인공지능 기술 개발과 패권 경쟁",
+   "count_in_pool": 37,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "사회 안전 범죄",
+   "description": "폭행·살인·사기 등 범죄 사건과 경찰 수사 동향",
+   "count_in_pool": 63,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "김병기 수사",
+   "description": "김병기 의원 공천헌금·편입 특혜 의혹 경찰 수사",
+   "count_in_pool": 58,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "사법개혁 법안",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 64,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "일본 정치·외교",
+   "description": "다카이치 총선 압승과 일본 개헌·호르무즈 파병 논의",
+   "count_in_pool": 20,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "국민의힘 분열",
+   "description": "한동훈 제명·장동혁 단식 등 국민의힘 내부 갈등과 분란",
+   "count_in_pool": 93,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 18,
+   "name": "민주당 합당 논의",
+   "description": "민주당과 조국혁신당 합당 제안 및 당내 찬반 논의",
+   "count_in_pool": 29,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "윤석열 내란 재판",
+   "description": "윤석열 내란 혐의 1심 선고와 항소 등 내란 재판 동향",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "코스피 증시 랠리",
+   "description": "코스피 5000 돌파 등 국내 증시 사상 최고 행진",
+   "count_in_pool": 65,
+   "merged_raw_topics": 1
+  }
+ ]
+}

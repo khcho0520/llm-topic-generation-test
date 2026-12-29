@@ -1,0 +1,145 @@
+{
+ "seed": 45,
+ "topics": [
+  {
+   "id": 1,
+   "name": "일본정치",
+   "description": "일본 총선 결과와 집권당의 개헌·외교 정책 방향 동향",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "한미기업형사처벌",
+   "description": "미국 정부의 한국 기업 경영진 형사처벌 관련 외교적 갈등 동향",
+   "count_in_pool": 3,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "연예·엔터",
+   "description": "연예인·배우의 사진·영상 등 엔터테인먼트 콘텐츠 관련 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "SNS·소셜미디어",
+   "description": "대통령의 소셜미디어 활용과 디지털 소통 동향",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "주제명",
+   "description": "정치·정당: 정당 합당·정치권 동향 및 정치인 발언 관련 뉴스",
+   "count_in_pool": 643,
+   "merged_raw_topics": 46
+  },
+  {
+   "id": 6,
+   "name": "사회안전망",
+   "description": "고독사 등 사회적 약자 발굴·지원 관련 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 7,
+   "name": "정치인별세",
+   "description": "전직 정치인의 사망 및 장례 관련 뉴스",
+   "count_in_pool": 2,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "노사교섭",
+   "description": "임금·처우 등 노사 간 교섭 및 합의 과정 동향",
+   "count_in_pool": 14,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 9,
+   "name": "인사·인사발령",
+   "description": "정부·공공기관·기업의 주요 보직 인사 동향",
+   "count_in_pool": 23,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 10,
+   "name": "형사사법개혁",
+   "description": "형사소송법 개정 및 검·경 수사권 조정 논의",
+   "count_in_pool": 30,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 11,
+   "name": "금융사기판결",
+   "description": "ATM 수수료 편취 등 금융 관련 형사사건 판결 동향",
+   "count_in_pool": 5,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 12,
+   "name": "경제성장·거시경제",
+   "description": "한미 성장률 역전과 고환율 등 거시경제 동향",
+   "count_in_pool": 42,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 13,
+   "name": "산업혁신·AI전환",
+   "description": "AI 기술 도입을 통한 기업 혁신과 산업 전환 동향",
+   "count_in_pool": 160,
+   "merged_raw_topics": 24
+  },
+  {
+   "id": 14,
+   "name": "대형참사·재난",
+   "description": "대규모 인명 피해 발생 사고의 수습과 원인 조사 동향",
+   "count_in_pool": 16,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 15,
+   "name": "중동긴장·유가",
+   "description": "중동 지역 긴장 고조와 유가·해상 운항 위협 동향",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "소득불평등",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 3,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 17,
+   "name": "교육정책",
+   "description": "학생 감소에도 사교육비 증가 등 교육 시장 동향",
+   "count_in_pool": 19,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 18,
+   "name": "입양정책",
+   "description": "입양 제도 운영상 문제점과 공적 지원 체계 보완 논의",
+   "count_in_pool": 3,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 19,
+   "name": "돌봄노동·가족돌봄",
+   "description": "가족이 돌봄 노동을 대신 수행하는 비공식 노동 실태",
+   "count_in_pool": 2,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "보험·핀테크",
+   "description": "비대면 기반 보험 설계사 플랫폼 출시 등 보험업 디지털 전환 동향",
+   "count_in_pool": 3,
+   "merged_raw_topics": 1
+  }
+ ]
+}

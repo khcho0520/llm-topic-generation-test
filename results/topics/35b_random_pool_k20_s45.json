@@ -1,0 +1,145 @@
+{
+ "seed": 45,
+ "topics": [
+  {
+   "id": 1,
+   "name": "한중대만외교",
+   "description": "한국·중국·대만 간 표기 문제 등 외교 마찰 동향",
+   "count_in_pool": 8,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 2,
+   "name": "의료연명정책",
+   "description": "연명치료 중단 관련 법적·제도적 논의 동향",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 3,
+   "name": "의료보건",
+   "description": "병원·의료기관의 서비스 혁신 및 헬스케어 동향",
+   "count_in_pool": 19,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 4,
+   "name": "심리상담热线",
+   "description": "심리 distress 시 무료 상담 전화 안내 등 정신건강 서비스 동향",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "지명변경외교",
+   "description": "지리적 명칭의 정치·외교적 재정의 동향",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 6,
+   "name": "영토영유권",
+   "description": "국가 간 영토 영유권 주장·확장 동향",
+   "count_in_pool": 6,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 7,
+   "name": "날씨기상",
+   "description": "전국 날씨·기상 이변 및 대기오염 등 기상 동향",
+   "count_in_pool": 26,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 8,
+   "name": "오늘의운세",
+   "description": "음력 날짜 기반 일간 운세·전통력 정보 동향",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "국내정치",
+   "description": "국내 정치권의 선거·정치 현안 동향",
+   "count_in_pool": 250,
+   "merged_raw_topics": 9
+  },
+  {
+   "id": 10,
+   "name": "부고",
+   "description": "개인·공인人物的 사망 소식 전달 동향",
+   "count_in_pool": 29,
+   "merged_raw_topics": 11
+  },
+  {
+   "id": 11,
+   "name": "스포츠외교",
+   "description": "국가 대표팀의 정치 protest·이적 등 스포츠계 동향",
+   "count_in_pool": 4,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 12,
+   "name": "정상외교현장",
+   "description": "정상 및 배우자의 공개 행사·일상 동향",
+   "count_in_pool": 10,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 13,
+   "name": "사회사건",
+   "description": "개인이나 가구를 대상으로 한 폭력·범죄 사건 동향",
+   "count_in_pool": 83,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 14,
+   "name": "교육분쟁",
+   "description": "교사와 학부모 간 갈등 및 민원 등 교육 현장 분쟁 동향",
+   "count_in_pool": 14,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 15,
+   "name": "교육국제교류",
+   "description": "대학·학교의 해외 교육 협력 및 학술 교류 동향",
+   "count_in_pool": 7,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 16,
+   "name": "기업경제",
+   "description": "기업의 가격 정책·투자 등 시장 경제 동향",
+   "count_in_pool": 433,
+   "merged_raw_topics": 53
+  },
+  {
+   "id": 17,
+   "name": "디지털규제",
+   "description": "플랫폼 콘텐츠 차단·검열 등 디지털 정책 규제 동향",
+   "count_in_pool": 6,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 18,
+   "name": "금융통화",
+   "description": "중앙은행의 금리 결정 및 통화정책 동향",
+   "count_in_pool": 27,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 19,
+   "name": "미래모빌리티",
+   "description": "자율주행·로보틱스 등 차세대 이동수단 기술·생태계 동향",
+   "count_in_pool": 5,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 20,
+   "name": "소비유통",
+   "description": "소비자의 결제·구매 패턴 등 소비 및 유통 시장 동향",
+   "count_in_pool": 63,
+   "merged_raw_topics": 16
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "seed": 45,
+ "topics": [
+  {
+   "id": 1,
+   "name": "주제명",
+   "description": "사기·범죄: 사기·절도 등 형사 범죄 적발 관련 뉴스",
+   "count_in_pool": 55,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "주제명",
+   "description": "청소년폭력: 학교 폭력·청소년 비행 및 가해자 처벌 관련 뉴스",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "교통·안전",
+   "description": "교통수단 탑승 시 안전 수칙 및 교통 안전 관련 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "노동안전",
+   "description": "산업현장 안전사고 방지와 노동자 안전 권리 관련 뉴스",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "주제명",
+   "description": "노동권·고용보호: workplace 내 부당대우와 노동자 권리 보호 관련 뉴스",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "성별·성소수자권리",
+   "description": "성희롱 등 성별·성적 지향에 따른 차별과 권리 관련 뉴스",
+   "count_in_pool": 7,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "주제명",
+   "description": "건강·의료: 질병 연구 결과와 건강 관리 관련 뉴스",
+   "count_in_pool": 28,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "날씨·기상",
+   "description": "일일 날씨 예보 및 기상 동향 관련 뉴스",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "에너지·친환경정책",
+   "description": "전기차 보급 등 에너지 전환 정책과 경제성 검토 관련 뉴스",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "복지정책",
+   "description": "기초연금 등 사회보장 제도 개편·확대 관련 뉴스",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "퇴직연금·연금제도",
+   "description": "퇴직연금 의무화 등 연금 제도 개편 관련 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "주제명",
+   "description": "부동산정책: 부동산 시장 대책과 정책 동향 관련 뉴스",
+   "count_in_pool": 40,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "소비트렌드",
+   "description": "소비자의 소비 성향·유통 트렌드 변화 관련 뉴스",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "주식시장",
+   "description": "주식시장 지수 급등·급락 등 증시 동향 관련 뉴스",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "금융정책",
+   "description": "설 명절 금융지원 확대 등 금융 정책 동향 관련 뉴스",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "주제명",
+   "description": "외교·국제관계: 정상 간 축전·외교 활동 및 국가 간 관계 동향 관련 뉴스",
+   "count_in_pool": 53,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "국제정치·외교이벤트",
+   "description": "국가 정상 간 외교적 사건·국제 정세 변화 관련 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "국제분쟁·전쟁",
+   "description": "국가 간 군사 충돌 및 무력 분쟁 동향 관련 뉴스",
+   "count_in_pool": 53,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "주제명",
+   "description": "정치·정당: 정당 합당·정치권 동향 및 정치인 발언 관련 뉴스",
+   "count_in_pool": 117,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "정치수사",
+   "description": "정치인에 대한 수사·기소·재판 동향 관련 뉴스",
+   "count_in_pool": 91,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "안보·국방",
+   "description": "한반도 안보 위협 및 국방·전략 무기 동향 관련 뉴스",
+   "count_in_pool": 16,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "경제평론",
+   "description": "경제·정치 현상에 대한 칼럼·평론성 기사",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "노사교섭",
+   "description": "임금·처우 등 노사 간 교섭 및 합의 과정 동향",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "인사·인사발령",
+   "description": "정부·공공기관·기업의 주요 보직 인사 동향",
+   "count_in_pool": 22,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "형사사법개혁",
+   "description": "형사소송법 개정 및 검·경 수사권 조정 논의",
+   "count_in_pool": 28,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "주제명",
+   "description": "물가·소비자물가: 원자재·환율 상승이 생활물가에 미치는 영향",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "경제성장·거시경제",
+   "description": "한미 성장률 역전과 고환율 등 거시경제 동향",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "스타트업지원",
+   "description": "스타트업 육성·지원 프로그램 및 액셀러레이팅 동향",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "기업윤리",
+   "description": "기업의 서비스 품질·윤리 문제와 대응 동향",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "배터리산업",
+   "description": "배터리 기업 수주·기술 경쟁 등 산업 동향",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "기업실적",
+   "description": "주요 기업의 매출·영업이익 등 경영 성과 동향",
+   "count_in_pool": 28,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "산업고용동향",
+   "description": "제조업·청년 등 산업별 고용 지표 변화와 추세 분석",
+   "count_in_pool": 12,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "산업혁신·AI전환",
+   "description": "AI 기술 도입을 통한 기업 혁신과 산업 전환 동향",
+   "count_in_pool": 29,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "에너지정책",
+   "description": "고유가 대응을 위한 유류세 인하 등 에너지 시장 정책 동향",
+   "count_in_pool": 20,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 35,
+   "name": "통상·무역정책",
+   "description": "미 통상 압박과 한국 기업에 미치는 무역 정책 동향",
+   "count_in_pool": 22,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 36,
+   "name": "대형참사·재난",
+   "description": "대규모 인명 피해 발생 사고의 수습과 원인 조사 동향",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 37,
+   "name": "중동긴장·유가",
+   "description": "중동 지역 긴장 고조와 유가·해상 운항 위협 동향",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 38,
+   "name": "교육정책",
+   "description": "학생 감소에도 사교육비 증가 등 교육 시장 동향",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  }
+ ]
+}

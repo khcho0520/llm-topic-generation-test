@@ -1,0 +1,145 @@
+{
+ "seed": 43,
+ "topics": [
+  {
+   "id": 1,
+   "name": "칼럼논평",
+   "description": "특정 사회·정치 현안에 대한 저널리스트의 직설적 논평·사설 뉴스",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "포토타임",
+   "description": "정치인·공공인사의 사진·표정 등 시각적 기록 뉴스",
+   "count_in_pool": 2,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "항공안전",
+   "description": "항공기 운항 관련 안전사고·지연 등 항공 안전 현안을 다룬 뉴스",
+   "count_in_pool": 6,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "우주추락물",
+   "description": "인공물·우주파편 등이 지표면에 추락하는 안전 현안 뉴스",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "언론윤리",
+   "description": "언론의 보도 방식이 피해자에게 2차 가해를 유발하는 문제를 다룬 뉴스",
+   "count_in_pool": 3,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 6,
+   "name": "인간소통",
+   "description": "개인의 이야기와 인간미를 다룬 휴먼인터뷰 뉴스를 다룬 뉴스",
+   "count_in_pool": 8,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "건강의료",
+   "description": "의약품·질병 등 건강과 의료 관련 현안을 다룬 뉴스",
+   "count_in_pool": 29,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 8,
+   "name": "기업경영",
+   "description": "기업의 제품·브랜드 전략 등 경영 활동을 다룬 뉴스",
+   "count_in_pool": 84,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 9,
+   "name": "AI기술활용",
+   "description": "인공지능 기술의 산업·일상 적용 사례를 다룬 뉴스",
+   "count_in_pool": 24,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 10,
+   "name": "노동노사",
+   "description": "기업과 노동조합 간의 임금·교섭 등 노사 갈등을 다룬 뉴스",
+   "count_in_pool": 34,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 11,
+   "name": "기상날씨",
+   "description": "기온·일교차 등 일기예보와 기상 정보를 다룬 뉴스",
+   "count_in_pool": 23,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 12,
+   "name": "사기범죄",
+   "description": "사기·편취 등 범죄 행위에 대한 수사·재판 뉴스를 다룬 뉴스",
+   "count_in_pool": 92,
+   "merged_raw_topics": 14
+  },
+  {
+   "id": 13,
+   "name": "국회청문회",
+   "description": "국회 차원의 증인 소환·현안 청문회 뉴스를 다룬 뉴스",
+   "count_in_pool": 6,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 14,
+   "name": "정당정치",
+   "description": "정당 내부의 당규·징계·당내 갈등 등 정당 동향을 다룬 뉴스",
+   "count_in_pool": 193,
+   "merged_raw_topics": 7
+  },
+  {
+   "id": 15,
+   "name": "사법제도",
+   "description": "사법 체계와 법제도의 변화·개혁을 다룬 뉴스",
+   "count_in_pool": 31,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 16,
+   "name": "노동권확대",
+   "description": "돌봄노동의 경력보장 등 노동자의 권익·작업환경 개선 뉴스를 다룬 뉴스",
+   "count_in_pool": 20,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 17,
+   "name": "국제정치",
+   "description": "전쟁·외교·국제관계 등 국제 현안을 다룬 뉴스",
+   "count_in_pool": 419,
+   "merged_raw_topics": 31
+  },
+  {
+   "id": 18,
+   "name": "국제형사사법",
+   "description": "국제형사재판소 체포·인도 등 국제 형사사법 협력을 다룬 뉴스",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "전력인프라",
+   "description": "AI 시대 전력 수요 증가에 따른 송전망 등 전력 인프라 구축 현안을 다룬 뉴스",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "아동학대",
+   "description": "양육 책임을 회피하며 자녀를 노동력으로 이용하는 아동 학대 뉴스",
+   "count_in_pool": 2,
+   "merged_raw_topics": 1
+  }
+ ]
+}

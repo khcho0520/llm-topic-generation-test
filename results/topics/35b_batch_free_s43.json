@@ -1,0 +1,208 @@
+{
+ "seed": 43,
+ "topics": [
+  {
+   "id": 1,
+   "name": "사법 개혁",
+   "description": "법왜곡죄·재판소원·검찰개혁 등 사법체계 변화와 논란",
+   "count_in_pool": 49,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "사회 범죄",
+   "description": "살인·성폭력·사기 등 주요 범죄 사건과 사법 판결",
+   "count_in_pool": 59,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "특검 수사",
+   "description": "종합특검·김건희특검 등 주요 특검 수사 및 압수수색",
+   "count_in_pool": 35,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "김병기 수사",
+   "description": "공천헌금·특혜 편입 의혹 등 김병기 관련 수사",
+   "count_in_pool": 33,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "윤석열 재판",
+   "description": "내란 우두머리·체포방해 등 윤석열 재판 진행",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "정치 동향",
+   "description": "정당 내부 갈등, 공천·선거·당권 경쟁 등 정치권 동향",
+   "count_in_pool": 10,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "민주당 합당",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 26,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "한동훈 제명",
+   "description": "한동훈 제명·장동혁 단식 등 국민의힘 당내 분란",
+   "count_in_pool": 51,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "지방 정치",
+   "description": "대구시장·서울시장 공천, 지역 통합 등 지방선거 동향",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "미중 갈등",
+   "description": "대만 포위훈련, 관세 압박, 미중 전략 경쟁",
+   "count_in_pool": 68,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "트럼프 관세",
+   "description": "트럼프 관세 인상·무역합의 파기 등 통상 압박",
+   "count_in_pool": 77,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "한중 외교",
+   "description": "한중 정상회담, 북핵 중재, 국방교류 등 한반도 외교",
+   "count_in_pool": 22,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "환율 유가",
+   "description": "원화 절하, 국제유가 급등 등 대외 경제 충격 요인",
+   "count_in_pool": 43,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "물가 소비",
+   "description": "물가 상승, 소비심리 위축, 가격 인상 등 민생 물가 동향",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "청년 고용",
+   "description": "청년 실업률, 구직난, 일자리 감소 등 청년 고용 위기",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "경제 성장",
+   "description": "GDP 성장률, 경제 지표, 경기 전망 등 거시경제 현황",
+   "count_in_pool": 13,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "기업 실적",
+   "description": "삼성전자 등 대기업 실적·성과급·노조 활동 등 기업 동향",
+   "count_in_pool": 30,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "금융 정책",
+   "description": "금리 동결, 대출 규제, 국민연금 등 금융·연금 정책",
+   "count_in_pool": 31,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "은행 금융",
+   "description": "은행 실적·대출 규제·금융회사 인사 등 금융권 동향",
+   "count_in_pool": 24,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "부동산 정책",
+   "description": "다주택자 규제, 아파트 가격, 전월세 등 부동산 시장 동향",
+   "count_in_pool": 61,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "주식 시장",
+   "description": "코스피·코스닥 사상 최고치 등 국내 증시 동향",
+   "count_in_pool": 30,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "노동 권익",
+   "description": "노조 활동, 노동법 개정, 산재·과로 등 노동 환경 이슈",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "기후 날씨",
+   "description": "일교차, 폭설, 한파 등 날씨 및 기후 변화 현안",
+   "count_in_pool": 26,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "교육 정책",
+   "description": "의대 증원, 고교학점제, 무상교육 확대 등 교육 현안",
+   "count_in_pool": 44,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "전기차 정책",
+   "description": "전기차 보조금 확대, 내연차 전환 지원 등 자동차 정책",
+   "count_in_pool": 37,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "퇴직연금",
+   "description": "퇴직연금 의무화, 퇴직금 분쟁 등 노후 소득 정책",
+   "count_in_pool": 18,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "반도체 AI",
+   "description": "반도체 기술 경쟁, AI 산업 동향 및 디지털 전환",
+   "count_in_pool": 23,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "건강 의료",
+   "description": "치매 예방, 비만치료, 암 생존율 등 건강·의료 정보",
+   "count_in_pool": 25,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "중동 전쟁",
+   "description": "미국·이스라엘·이란 간 군사 충돌과 국제 안보 위기",
+   "count_in_pool": 56,
+   "merged_raw_topics": 1
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "seed": 44,
+ "topics": [
+  {
+   "id": 1,
+   "name": "퍼스트레이프",
+   "description": "대통령 배우자의 외교·사회 활동 소식",
+   "count_in_pool": 2,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "연 celebrity",
+   "description": "연예인의 스캔들·사생활 관련 소식",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "문화·여가",
+   "description": "영화·드라마·연극 등 문화 콘텐츠 감상 안내",
+   "count_in_pool": 3,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "문화수출",
+   "description": "K웹툰 등 한국 문화 콘텐츠의 해외 진출·반응 소식",
+   "count_in_pool": 4,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "디지털육아",
+   "description": "자녀의 디지털 매체 이용을 부모가 관리하는 소식",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "음주문화",
+   "description": "年轻人的饮酒习惯变化及相关社会趋势",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "기업법제",
+   "description": "쿠팡 집단소송제 등 기업 규제·법 개정 관련 소식",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "크리에이터경제",
+   "description": "유튜브 등 개인 크리에이터의 성장·사업화 소식",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "군정동향",
+   "description": "군 인사·기율 위반 등 군 내부 소식",
+   "count_in_pool": 13,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 10,
+   "name": "문화비평",
+   "description": "중국 사회·문화 현상을 한자·컬럼 형식으로 분석한 소식",
+   "count_in_pool": 17,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 11,
+   "name": "사회단신",
+   "description": "개인 부고·승진·수상 등 개인 동향 소식",
+   "count_in_pool": 32,
+   "merged_raw_topics": 7
+  },
+  {
+   "id": 12,
+   "name": "인구·저출산",
+   "description": "출산율·인구구조 변화 및 인구 위기 관련 소식",
+   "count_in_pool": 5,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 13,
+   "name": "IT·디바이스",
+   "description": "스마트폰·태블릿 등 IT 기기 신제품 출시 소식",
+   "count_in_pool": 4,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 14,
+   "name": "생활경제",
+   "description": "물가·소비·할인 등 생활 밀착형 경제 소식",
+   "count_in_pool": 85,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 15,
+   "name": "프로구단 매각",
+   "description": "프로팀 구단 매각·소유권 이전 관련 소식",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 16,
+   "name": "거시경제",
+   "description": "세계·국내 성장률 등 거시 경제지표 전망 소식",
+   "count_in_pool": 8,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 17,
+   "name": "정보·안보",
+   "description": "국가정보원 등의 정보분석·테러 등 안보 소식",
+   "count_in_pool": 17,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 18,
+   "name": "정치",
+   "description": "정부·대통령의 정책 지시 및 정치권 소식",
+   "count_in_pool": 787,
+   "merged_raw_topics": 31
+  },
+  {
+   "id": 19,
+   "name": "항공물류",
+   "description": "항공사의 화물 운송 실적 등 항공 물류 소식",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "노동개혁",
+   "description": "노동시장 구조개혁 필요성을 주식시장 사례와 비교해 주장한 기고",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  }
+ ]
+}

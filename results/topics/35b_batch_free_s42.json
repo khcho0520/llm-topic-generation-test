@@ -1,0 +1,264 @@
+{
+ "seed": 42,
+ "topics": [
+  {
+   "id": 1,
+   "name": "중동 전쟁·이란",
+   "description": "미국·이스라엘의 이란 공습, 이란 반격, 호르무즈 위기",
+   "count_in_pool": 51,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "일본·다카이치",
+   "description": "다카이치 총선 승리, 한일관계, 호르무즈 파병 논의",
+   "count_in_pool": 23,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "검찰 수사·기소",
+   "description": "특검·검찰의 압수수색, 기소, 항소, 수사 진행 상황",
+   "count_in_pool": 40,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 4,
+   "name": "범죄·사건",
+   "description": "살인·강도·성범죄·사기 등 주요 형사 사건과 재판",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 5,
+   "name": "사법개혁 입법",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 37,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "김건희·명태균 사건",
+   "description": "김건희 특검, 명태균 공천거래, 김예성 등 관련 재판·수사",
+   "count_in_pool": 48,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 7,
+   "name": "윤석열 내란재판",
+   "description": "윤석열 내란 우두머리·체포방해 등 내란 재판 진행과 판결",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "반도체 산업",
+   "description": "HBM·반도체 투자·수출 등 반도체 산업 경쟁과 기술 동향",
+   "count_in_pool": 15,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "AI·로보틱스",
+   "description": "AI 인재 패권, 로봇 기술, AI 일자리 영향 등 AI 산업 동향",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 10,
+   "name": "자동차 산업",
+   "description": "현대차·기아·테슬라 등 자동차 기업 전략과 전기차 시장",
+   "count_in_pool": 19,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 11,
+   "name": "기업 실적·재무",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "유통·이커머스",
+   "description": "쿠팡, 오프라인·온라인 유통 경쟁, 이커머스 시장 동향",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 13,
+   "name": "트럼프 관세·무역",
+   "description": "트럼프의 관세 인상, 한미 무역합의, 301조 조사 등 통상 갈등",
+   "count_in_pool": 40,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "트럼프 외교·군사",
+   "description": "트럼프의 베네수엘라·그린란드·이란 등 외교·군사 행동",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 15,
+   "name": "한중·북중 외교",
+   "description": "이 대통령 방중, 한중 정상회담, 북중·북미 관계 동향",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 16,
+   "name": "북핵·한반도 안보",
+   "description": "북한核 문제, 한미 방위 분담, 주한미군, 한반도 안보形势",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 17,
+   "name": "미중 전략경쟁",
+   "description": "대만 포위훈련, 미중 정상외교, 기술 패권, 칩 수출 규제",
+   "count_in_pool": 36,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "정치·여당 동향",
+   "description": "민주당·국민의힘 공천, 당내 갈등, 최고위·윤리위 등 여당 정치 동향",
+   "count_in_pool": 54,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "야당·정당 갈등",
+   "description": "조국혁신당, 개혁신당 등 야당 간 합당·필리버스터·정당 경쟁",
+   "count_in_pool": 36,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "지역정치·선거",
+   "description": "서울시장·대구시장 공천, 지방선거, 지역 통합 등 지역 정치",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 21,
+   "name": "노동·노조",
+   "description": "노란봉투법, 노조 파업, 성과급, 하청노동자 권리 등 노동 이슈",
+   "count_in_pool": 40,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 22,
+   "name": "성별·성소수자",
+   "description": "성교육, 성희롱, 성차별, 성전환 등 성별 관련 사회 이슈",
+   "count_in_pool": 6,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 23,
+   "name": "건강·의료",
+   "description": "만성질환, 치매 예방, 비만치료제, 의료비 부담 등 건강 이슈",
+   "count_in_pool": 27,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 24,
+   "name": "교육·대학",
+   "description": "등록금 인상, 의대 증원, 학력평가, 대학 경쟁률 등 교육 현안",
+   "count_in_pool": 40,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 25,
+   "name": "부동산 정책",
+   "description": "다주택자 규제, 대출연장, 양도세, 공급확대 등 부동산 정책 논의",
+   "count_in_pool": 20,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 26,
+   "name": "가계부채·금융",
+   "description": "가계빚, 저신용자 대출, 불법사금융, 은행 금리 등 금융 이슈",
+   "count_in_pool": 36,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 27,
+   "name": "이 대통령 정책",
+   "description": "이 대통령의 부동산·연금·검찰·경제 등 주요 정책 발언",
+   "count_in_pool": 37,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 28,
+   "name": "퇴직연금·연금",
+   "description": "국민연금 인상, 퇴직연금 의무화, 주택연금 등 연금 정책",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 29,
+   "name": "취약계층 복지",
+   "description": "기초연금, 생계급여, 청년월세, 후불교통카드 등 복지 정책",
+   "count_in_pool": 52,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 30,
+   "name": "물가·소비자物价",
+   "description": "식료품·외식 가격 인상, 프랜차이즈 가격, 소비자 물가 동향",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 31,
+   "name": "전기·에너지 요금",
+   "description": "전기요금 인상, 산업용 에너지 비용, LNG 쇼크 등 에너지 요금",
+   "count_in_pool": 9,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 32,
+   "name": "환율·외환 시장",
+   "description": "원화 환율 급등, 달러 환전, 외환당국 개입 등 외환 시장 동향",
+   "count_in_pool": 22,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 33,
+   "name": "국제유가·에너지",
+   "description": "중동발 유가 급등, 유류세 인하, 에너지 공급망 충격",
+   "count_in_pool": 23,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 34,
+   "name": "날씨·기후",
+   "description": "일기예보, 한파, 폭설, 폭염 등 날씨와 기후 관련 정보",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 35,
+   "name": "주택시장 동향",
+   "description": "아파트 매매가·전세·월세 가격 동향과 매물 변화",
+   "count_in_pool": 25,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 36,
+   "name": "사회·문화 현상",
+   "description": "절약 경쟁, K자 소비, 고독사, 동물학대 등 사회문화 현상",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 37,
+   "name": "코스피·증시",
+   "description": "코스피 5000 돌파 등 국내 증시 사상 최고 행진",
+   "count_in_pool": 34,
+   "merged_raw_topics": 1
+  }
+ ]
+}

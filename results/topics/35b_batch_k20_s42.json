@@ -1,0 +1,145 @@
+{
+ "seed": 42,
+ "topics": [
+  {
+   "id": 1,
+   "name": "중동 전쟁·이란",
+   "description": "미국·이스라엘의 이란 공습, 이란 반격, 호르무즈 위기",
+   "count_in_pool": 51,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 2,
+   "name": "일본·다카이치",
+   "description": "다카이치 총선 승리, 한일관계, 호르무즈 파병 논의",
+   "count_in_pool": 23,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 3,
+   "name": "검찰 수사·기소",
+   "description": "특검·검찰의 압수수색, 기소, 항소, 수사 진행 상황",
+   "count_in_pool": 104,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 4,
+   "name": "김건희·명태균 사건",
+   "description": "김건희 특검, 명태균 공천거래, 김예성 등 관련 재판·수사",
+   "count_in_pool": 52,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 5,
+   "name": "윤석열 내란재판",
+   "description": "윤석열 내란 우두머리·체포방해 등 내란 재판 진행과 판결",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 6,
+   "name": "자동차 산업",
+   "description": "현대차·기아·테슬라 등 자동차 기업 전략과 전기차 시장",
+   "count_in_pool": 51,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 7,
+   "name": "기업 실적·재무",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 14,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 8,
+   "name": "유통·이커머스",
+   "description": "쿠팡, 오프라인·온라인 유통 경쟁, 이커머스 시장 동향",
+   "count_in_pool": 17,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 9,
+   "name": "트럼프 관세·무역",
+   "description": "트럼프의 관세 인상, 한미 무역합의, 301조 조사 등 통상 갈등",
+   "count_in_pool": 61,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 10,
+   "name": "한중·북중 외교",
+   "description": "이 대통령 방중, 한중 정상회담, 북중·북미 관계 동향",
+   "count_in_pool": 34,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 11,
+   "name": "미중 전략경쟁",
+   "description": "대만 포위훈련, 미중 정상외교, 기술 패권, 칩 수출 규제",
+   "count_in_pool": 36,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 12,
+   "name": "정치·여당 동향",
+   "description": "민주당·국민의힘 공천, 당내 갈등, 최고위·윤리위 등 여당 정치 동향",
+   "count_in_pool": 90,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 13,
+   "name": "지역정치·선거",
+   "description": "서울시장·대구시장 공천, 지방선거, 지역 통합 등 지역 정치",
+   "count_in_pool": 5,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 14,
+   "name": "노동·노조",
+   "description": "노란봉투법, 노조 파업, 성과급, 하청노동자 권리 등 노동 이슈",
+   "count_in_pool": 46,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 15,
+   "name": "교육·대학",
+   "description": "등록금 인상, 의대 증원, 학력평가, 대학 경쟁률 등 교육 현안",
+   "count_in_pool": 67,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 16,
+   "name": "취약계층 복지",
+   "description": "기초연금, 생계급여, 청년월세, 후불교통카드 등 복지 정책",
+   "count_in_pool": 160,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 17,
+   "name": "국제유가·에너지",
+   "description": "중동발 유가 급등, 유류세 인하, 에너지 공급망 충격",
+   "count_in_pool": 92,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 18,
+   "name": "주택시장 동향",
+   "description": "아파트 매매가·전세·월세 가격 동향과 매물 변화",
+   "count_in_pool": 25,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "사회·문화 현상",
+   "description": "절약 경쟁, K자 소비, 고독사, 동물학대 등 사회문화 현상",
+   "count_in_pool": 21,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "코스피·증시",
+   "description": "코스피 5000 돌파 등 국내 증시 사상 최고 행진",
+   "count_in_pool": 34,
+   "merged_raw_topics": 1
+  }
+ ]
+}

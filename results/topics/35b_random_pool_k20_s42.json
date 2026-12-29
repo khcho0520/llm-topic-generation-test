@@ -1,0 +1,145 @@
+{
+ "seed": 42,
+ "topics": [
+  {
+   "id": 1,
+   "name": "필리버스터정치",
+   "description": "국회 본회의장에서의 장시간 연설 등 입법 저지 활동 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 2,
+   "name": "계절에세이칼럼",
+   "description": "계절·풍경을 매개로 일상을 성찰하는 에세이·기고 뉴스",
+   "count_in_pool": 4,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 3,
+   "name": "채용카드개선",
+   "description": "기업 인사카드에서 학력·출신 등 개인정보 항목을 삭제하는 채용 제도 변화 뉴스",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 4,
+   "name": "연예체포공개",
+   "description": "연예인의 음주운전 체포 등 영상 공개와 사회적 파장 뉴스",
+   "count_in_pool": 6,
+   "merged_raw_topics": 4
+  },
+  {
+   "id": 5,
+   "name": "건강의료",
+   "description": "질병·치료·건강 정보 등 보건·의료 관련 뉴스",
+   "count_in_pool": 26,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 6,
+   "name": "식물탄소흡수",
+   "description": "식물의 탄소 흡수 효율과 환경 조건 관련 과학 뉴스",
+   "count_in_pool": 9,
+   "merged_raw_topics": 9
+  },
+  {
+   "id": 7,
+   "name": "학원수강모집",
+   "description": "학원·교육기관의 계절별 수강생 모집과 프로그램 안내 뉴스",
+   "count_in_pool": 4,
+   "merged_raw_topics": 3
+  },
+  {
+   "id": 8,
+   "name": "이커머스법인지방",
+   "description": "이커머스 기업 대표의 경찰 출석 등 기업 사법 수사 동향 뉴스",
+   "count_in_pool": 10,
+   "merged_raw_topics": 6
+  },
+  {
+   "id": 9,
+   "name": "전세계약주의",
+   "description": "전세 계약 시 임대인·주택 확인 요령 등 실거주자 보호 뉴스",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 10,
+   "name": "중동군사전략",
+   "description": "이스라엘의 이란 군사 작전 목표·전략 변화를 다룬 뉴스",
+   "count_in_pool": 22,
+   "merged_raw_topics": 9
+  },
+  {
+   "id": 11,
+   "name": "대통령사저감사",
+   "description": "대통령 사저 관련 특혜·의혹에 대한 감사 조사 뉴스",
+   "count_in_pool": 5,
+   "merged_raw_topics": 5
+  },
+  {
+   "id": 12,
+   "name": "외교정치",
+   "description": "국가 간 외교 관계·외교적 압박 및 국제 정치 현안을 다룬 뉴스",
+   "count_in_pool": 734,
+   "merged_raw_topics": 427
+  },
+  {
+   "id": 13,
+   "name": "가맹거래법위반",
+   "description": "프랜차이즈 본사의 가맹점 구매 강요 등 가맹거래 질서 위반 뉴스",
+   "count_in_pool": 9,
+   "merged_raw_topics": 9
+  },
+  {
+   "id": 14,
+   "name": "뷰티산업경쟁",
+   "description": "글로벌 뷰티 시장 내 기업 간 경쟁과 산업 동향을 다룬 뉴스",
+   "count_in_pool": 107,
+   "merged_raw_topics": 84
+  },
+  {
+   "id": 15,
+   "name": "반도체전망변동",
+   "description": "반도체 기업 수석의 대규모 이익·손실 전망 뉴스",
+   "count_in_pool": 2,
+   "merged_raw_topics": 2
+  },
+  {
+   "id": 16,
+   "name": "외환환율동향",
+   "description": "원·달러 환율 등 외환시장 변동 추이와 원인을 다룬 뉴스",
+   "count_in_pool": 47,
+   "merged_raw_topics": 23
+  },
+  {
+   "id": 17,
+   "name": "파킹ETF자금유입",
+   "description": "수익률 높은 파킹형 ETF로 투자 자금 이동 동향",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 18,
+   "name": "상생지급정책",
+   "description": "기업이 명절 전 협력사 대금을 조기 지급하는 상생 경영 동향 뉴스",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 19,
+   "name": "가족참사수사",
+   "description": "가족 구성원을 살해한 뒤 자살한 사건과 수경위 뉴스",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  },
+  {
+   "id": 20,
+   "name": "기업지배구조개편",
+   "description": "[withheld: overlaps a headline]",
+   "count_in_pool": 1,
+   "merged_raw_topics": 1
+  }
+ ]
+}
