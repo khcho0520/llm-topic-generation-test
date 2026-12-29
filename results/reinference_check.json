@@ -1,0 +1,7 @@
+{
+ "model": "qwen3.5:9b",
+ "seed": 42,
+ "n_prompts": 120,
+ "same_answer_share": 1.0,
+ "ollama_version": "0.40.21"
+}
